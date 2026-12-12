@@ -1,5 +1,9 @@
 # Codex 安装与使用
 
+## 从另一台电脑开始
+
+随包的 piano-engraving 和 piano-midi-expression 各带一份可离线阅读的案例。打开“视图 → AI 连接”，点“配置 Codex”或“更新连接”，再在 Codex 中重新连接 MuseScore。配置时校验两份文件，在当前用户的 .agents/skills 下为缺少的技能创建独立副本。原有个人技能优先保留。配置文件备份留在 Codex 用户目录。检查连接时读取 portableGuide、edition 和 packageError 可区分随包资料、已安装的个人技能及缺件。源码版仍可沿用完整研究库。
+
 0.133／MCP2.4起，可以在软件中独立启停、设置Codex启动并查看连接进程，步骤见[管理连接](CONNECTION_CONTROL.md)。更新连接路径时保留已有关闭状态。
 
 ## 读取MuseScore原生图片（0.141／MCP2.6）

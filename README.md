@@ -6,7 +6,9 @@
 
 可选解释/原曲资料、直接读取当前内存谱、外部材料/模型与讨论/回写边界，详见 [上下文集成契约](docs/AI_CONTEXT_INTEGRATION.md)。
 
-当前0.144／MCP2.7.1可按分析、演奏或净谱读取选段，并用`refresh_arrangement_context`继续原范围与要求；实际音名、乐器、反复和参考资料见[P2接口](docs/P2_CONTEXT_API.md)。
+0.177.2／MCP 2.7.6 的 Windows 包附带净书、力度两项便携技能和对应实例。在“视图 → AI 连接”配置 Codex，换电脑后在新电脑再配置一次。个人同名技能会保留。便携版的操作与案例相邻存放，移动程序后从新目录更新连接即可。开发环境和完整研究库可继续使用 MCP_MUSESCORE_DIR 和 PIANO_EXPRESSION_DIR。
+
+当前版本可按分析、演奏或净谱读取选段，并用`refresh_arrangement_context`继续原范围与要求；实际音名、乐器、反复和参考资料见[P2接口](docs/P2_CONTEXT_API.md)。
 
 # MuseScore MCP Server
 

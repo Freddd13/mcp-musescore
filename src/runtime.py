@@ -242,6 +242,37 @@ def _pinned_skill_digest(guide: Path, source: Path, version: str) -> str:
     return ""
 
 
+def _portable_materials(name: str) -> tuple[dict[str, bytes], str]:
+    """A packaged skill is two data files, independent of the install path and any checkout."""
+    if not getattr(sys, "frozen", False):
+        return {}, ""
+    base = Path(sys.executable).resolve().parent
+    hashes = _research_manifest(base / "build-manifest.json").get("skillFilesSHA256", {})
+    files = {}
+    for relative in ("SKILL.md", "references/guide.md"):
+        key = f"skills/{name}/{relative}"
+        try:
+            data = (base / key).read_bytes()
+        except OSError:
+            return {}, f"缺少 {key}，请重新解压完整程序包。"
+        if not isinstance(hashes, dict) or hashlib.sha256(data).hexdigest() != hashes.get(key):
+            return {}, f"{key} 与发布清单不符，请重新解压完整程序包。"
+        files[relative] = data
+    return files, ""
+
+
+def _install_portable_skill(files: dict[str, bytes], target: Path) -> None:
+    import tempfile
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=target.parent, prefix=".kumo-") as temp:
+        stage = Path(temp) / target.name
+        for relative, data in files.items():
+            path = stage / relative
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(data)
+        stage.rename(target)
+
+
 def check_codex_skills(application: str | None, configure: bool = False) -> list[dict]:
     """Locate installed skills and their local research, optionally linking known sources."""
     executable = Path(application).absolute() if application else Path(sys.executable).absolute()
@@ -276,12 +307,18 @@ def check_codex_skills(application: str | None, configure: bool = False) -> list
                     continue
             matching = root
             break
+        portable, package_error = _portable_materials(name)
         install_error = ""
         skill = next((directory / "SKILL.md" for directory in (target, codex)
                       if (directory / "SKILL.md").is_file()), target / "SKILL.md")
-        if configure and matching and not (skill.is_file() or target.exists() or target.is_symlink()):
+        if configure and not (skill.is_file() or target.exists() or target.is_symlink()):
             try:
-                _link_skill((matching / skill_source).resolve(), target)
+                if portable:
+                    _install_portable_skill(portable, target)
+                elif package_error:
+                    install_error = package_error
+                elif matching:
+                    _link_skill((matching / skill_source).resolve(), target)
             except (OSError, subprocess.SubprocessError) as error:
                 install_error = str(error).splitlines()[0]
         try:
@@ -289,7 +326,15 @@ def check_codex_skills(application: str | None, configure: bool = False) -> list
         except OSError:
             contents = None
         installed = contents is not None
-        matches = _matches_digest(contents, expected) if installed and expected else None
+        installed_portable = False
+        if portable and contents == portable["SKILL.md"]:
+            try:
+                installed_portable = (skill.parent / "references/guide.md").read_bytes() == portable["references/guide.md"]
+            except OSError:
+                pass
+            if not installed_portable:
+                install_error = "本机案例已更改或缺失，已保留个人目录。随包案例可从 AI 连接中打开。"
+        matches = _matches_digest(contents, expected) if installed and expected and not installed_portable else None
         version = pinned if matches else _skill_version(contents) if installed else ""
         library_version = ""
         if matching:
@@ -299,6 +344,10 @@ def check_codex_skills(application: str | None, configure: bool = False) -> list
             "name": name, "label": label, "installed": installed,
             "skill": str(skill), "source": str(skill.resolve()) if installed else "",
             "research": str((matching / library).resolve()) if matching else "",
+            "portableGuide": str(Path(sys.executable).resolve().parent / "skills" / name / "references/guide.md") if portable else "",
+            "portableVersion": _skill_version(portable["SKILL.md"]) if portable else "",
+            "edition": ("portable" if installed_portable else "personal") if installed else "",
+            "packageError": package_error,
             "version": version, "researchVersion": library_version,
             "requiredVersion": pinned or "", "matchesRelease": matches,
             "researchError": (f"资料版本或校验值与 {pinned} 不符：{rejected}"
