@@ -112,6 +112,17 @@ def codex_configuration() -> Path:
     return Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")) / "config.toml"
 
 
+def codex_entry() -> Path:
+    """Keep a portable installation's command stable across runtime upgrades."""
+    exe = Path(sys.executable).resolve()
+    if getattr(sys, "frozen", False) and exe.parent.parent.name.lower() == "mcp":
+        root = exe.parent.parent
+        entry = root.parent.parent / "KumoMCP.exe"
+        if root.parent.name.lower() == "tools" and entry.is_file() and (root / "current.json").is_file():
+            return entry
+    return exe
+
+
 def codex_status() -> dict:
     import tomlkit
     config = codex_configuration()
@@ -119,7 +130,13 @@ def codex_status() -> dict:
         return {"configured": False, "enabled": False, "configuration": str(config)}
     document = tomlkit.parse(config.read_text("utf-8-sig"))
     server = document.get("mcp_servers", {}).get("musescore")
-    return {"configured": server is not None,
+    args = server.get("args", []) if server is not None else []
+    application = ""
+    if isinstance(args, list) and "--application" in args:
+        index = args.index("--application") + 1
+        if index < len(args):
+            application = str(args[index])
+    return {"configured": server is not None, "application": application,
             "enabled": server is not None and bool(server.get("enabled", True)),
             "configuration": str(config), "program": str(server.get("command", "")) if server is not None else ""}
 
@@ -302,14 +319,14 @@ def register_codex(application: str | None = None) -> dict:
     if application:
         arguments += ["--application", str(Path(application).resolve())]
     # Only this server's launch fields change. Other tables and comments remain.
-    server["command"] = str(Path(sys.executable).resolve())
+    server["command"] = str(codex_entry())
     server["args"] = arguments
     for key in ("url", "auth", "bearer_token_env_var", "http_headers", "env_http_headers"):
         if key in server:
             del server[key]
     server.setdefault("enabled", True)
-    server["startup_timeout_sec"] = 20
-    server["tool_timeout_sec"] = 60
+    server.setdefault("startup_timeout_sec", 20)
+    server.setdefault("tool_timeout_sec", 60)
     backup = _save_codex(document, old)
     return {"ok": True, "configuration": str(config), "backup": backup, "codex": codex_status(),
             "skills": check_codex_skills(application, configure=True),

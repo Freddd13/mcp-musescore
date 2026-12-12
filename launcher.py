@@ -37,6 +37,9 @@ def main() -> None:
             result = {"configuration": str(config), "enabled": enabled(config),
                       "instances": instances(options.application), "mcpVersion": VERSION,
                       "skills": check_codex_skills(options.application)}
+            if result["enabled"]:
+                import server
+                result["tools"] = sorted(tool.name for tool in asyncio.run(server.mcp.list_tools()))
             if result["enabled"] and result["instances"]:
                 from src.client import MuseScoreClient
                 host, port = installed_connection(options.application)
