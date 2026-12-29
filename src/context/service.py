@@ -107,10 +107,12 @@ class ContextService:
                 if context["snapshotId"] == snapshot_id and context["scope"] == scope
                 and set(request.get("fields", [])) <= set(context.get("fieldsRead", []))
                 and ("performance" not in request["fields"] or context.get("playbackRevision") == state.get("playbackRevision"))), None)
-            if cached is None:
-                raise ContextError("请暂停乐谱播放后读取完整声部。已经读取的任务可以继续查看。")
-            tables = {name: copy.deepcopy(cached["scoreSnapshot"].get(name, [])) for name in tables}
-            cursor = end
+            if cached is not None and "geometry" not in request["fields"]:
+                tables = {name: copy.deepcopy(cached["scoreSnapshot"].get(name, [])) for name in tables}
+                cursor = end
+            else:
+                # A first request during playback uses the host's versioned copy.
+                cached = None
         while cursor < end:
             page = await self.command("arrangementRange", {
                 "snapshotId": snapshot_id, "scope": scope,
@@ -316,7 +318,10 @@ class ContextService:
         return await self.write("submitArrangementOptions", {
             "snapshotId": context["snapshotId"], "options": [
                 {"scope": allowed, **option} for option in options],
-            "taskBrief": {**(brief if brief is not None else context.get("taskBrief", {})), "scope": allowed},
+            # Pinned requests keep the constraints chosen in the score window.
+            "taskBrief": ({**(brief or {}), **context["taskBrief"], "scope": allowed}
+                          if context.get("taskBrief", {}).get("pinId")
+                          else {**(brief if brief is not None else context.get("taskBrief", {})), "scope": allowed}),
             "operationId": str(uuid4()),
         })
 

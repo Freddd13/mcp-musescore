@@ -100,6 +100,8 @@ def setup_arrangement_tools(mcp, service: ContextService):
             "preserveManual": preserve_manual,
             "operationId": str(uuid4()),
         }
+        if context.get("taskBrief", {}).get("pinId"):
+            request["taskBrief"] = context["taskBrief"]
         if peak_tick is not None:
             request["peakTick"] = peak_tick
         return await call(service.write("proposeVelocityAdjustment", request))

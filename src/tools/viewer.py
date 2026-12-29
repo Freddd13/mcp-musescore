@@ -51,6 +51,57 @@ def setup_viewer_tools(mcp, client: MuseScoreClient, context_service=None):
         return ToolResult(content=[TextContent(text=caption),
             ImageContent(data=result["pngBase64"], mimeType="image/png")], structured_content=metadata)
 
+    @mcp.tool(
+        description=(
+            "读取当前窗口在 AI 协作中钉选的段落、改动要求、上轮基准、原曲关联和 MIDI 轨概况，"
+            "同时取得 MuseScore 原图、音符 ref 和 contextId。提交完整新版本请用 submit_arrangement_options。"
+            "不随临时选音改变。长段落用 get_arrangement_context 和 get_score_image 继续读。"
+        ),
+        tags={"score"},
+        annotations={"readOnlyHint": True},
+    )
+    async def read_pinned_passage(
+        purpose: Annotated[str, "analysis、performance 或 engraving"] = "analysis",
+        whole_system: Annotated[bool, "同时看所在整行"] = False,
+    ) -> ToolResult:
+        if context_service is None:
+            raise ToolError("请从随包 AI 连接重新连接 Codex。")
+        try:
+            state = await context_service.command("arrangementState", {"includePin": True})
+            pin = state.get("pin")
+            if not pin or not pin.get("scope"):
+                raise ToolError("在谱面选中音符或小节，右键选“钉选这段给 AI”。")
+            context = await context_service.capture({
+                "scope": pin["scope"], "taskBrief": pin["taskBrief"], "purpose": purpose,
+                "expectedScoreSessionId": state["scoreSessionId"],
+            })
+            if state["snapshotId"] != context["snapshotId"]:
+                raise ToolError("读取中乐谱有改动，请再读一次钉选段落。")
+            image = await read_native(context, 0, whole_system)
+            latest = await context_service.command("arrangementState", {"includePin": True})
+            if (latest.get("pin", {}).get("requestId") != pin["requestId"]
+                    or latest.get("snapshotId") != context["snapshotId"]):
+                raise ToolError("段落、乐谱或要求已变，请重新读取。")
+        except ContextError as error:
+            raise ToolError(str(error)) from error
+        snapshot = context["scoreSnapshot"]
+        notes = snapshot.get("notes", [])
+        # Cap only this first view. The retained context includes every voice.
+        detail = {
+            "contextId": context["contextId"], "snapshotId": context["snapshotId"],
+            "title": context["title"], "scoreSessionId": state["scoreSessionId"],
+            "scope": context["scope"], "pin": pin, "playing": latest.get("playing"),
+            "notes": notes[:128], "noteCount": len(notes), "moreNotes": len(notes) > 128,
+            "imageCount": image.structured_content["imageCount"],
+            "ticksPerQuarter": context["ticksPerQuarter"],
+        }
+        for key in ("rests", "keys", "hands", "harmonies", "pedals", "occurrences", "boundaryRelations"):
+            detail[key] = snapshot.get(key, [])[:64]
+        if "performance" in context:
+            detail["attacksAndPedal"] = context["performance"].get("events", [])[:128]
+        return ToolResult(content=[TextContent(text=pin["prompt"]), *image.content],
+                          structured_content=detail)
+
     @mcp.resource(
         VIEWER_URI,
         app=AppConfig(csp=ResourceCSP(resource_domains=["https://unpkg.com"])),

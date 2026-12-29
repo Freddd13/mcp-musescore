@@ -20,27 +20,21 @@ def setup_staff_instruments_tools(mcp, client: MuseScoreClient):
         })
 
     @mcp.tool(
-        description="Legacy visibility operation, not audio mute. MuseScore 3 lacks this staff property and reports unsupported; use Mixer for audio mute.",
-        tags={"staff"},
+        description="查看当前谱表、乐器和声部编号。静音请使用 MuseScore 混音器。",
+        tags={"staff"}, annotations={"readOnlyHint": True},
     )
-    async def set_staff_mute(
-        staff: Annotated[int, "Staff number (0-based)"],
-        mute: Annotated[bool, "True to hide the staff, False to show it (legacy parameter name)"],
-    ):
-        return await client.send_command("setStaffMute", {
-            "staff": staff,
-            "mute": mute
-        })
+    async def list_score_staves():
+        from ..client.responses import unwrap_response
+        from fastmcp.exceptions import ToolError
+        result = unwrap_response(await client.send_command("arrangementState", {"whole": True}))
+        if not isinstance(result, dict) or "staves" not in result:
+            raise ToolError(result.get("error", "请先打开乐谱。") if isinstance(result, dict) else "请先打开乐谱。")
+        return {key: result.get(key) for key in ("title", "staves", "parts", "scoreSessionId")}
 
     @mcp.tool(
-        description="Open MuseScore's instrument dialog for manual selection. Does not automatically apply the requested sound.",
+        description="打开 MuseScore 的乐器对话框，由用户选择乐器。更换钢琴插件请使用音源与效果面板。",
         tags={"staff"},
     )
-    async def set_instrument_sound(
-        staff: Annotated[int, "Staff number (0-based)"],
-        instrument_id: Annotated[str, "ID of the new instrument sound"],
-    ):
-        return await client.send_command("setInstrumentSound", {
-            "staff": staff,
-            "instrumentId": instrument_id
-        })
+    async def open_instrument_dialog():
+        # Existing 3.x bridges require both placeholder fields to open this dialog.
+        return await client.send_command("setInstrumentSound", {"staff": 0, "instrumentId": "manual"})

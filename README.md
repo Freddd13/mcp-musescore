@@ -1,5 +1,7 @@
 # Freddd13 的 Codex / MuseScore 3 Evolution 分支
 
+**AI 协作 · 2.8.0**　在 MuseScore 0.182.0 预览版选中小节，右键选“钉选这段给 AI”。给 Codex 发送“读取钉选段落，给我两版左手”。`read_pinned_passage` 返回实际谱图、范围、约束、音符与编号，附相关录音和 MIDI 轨概况。用同一 `contextId` 提交一至三版写法。点“基于这版继续改”后再读取，`pin.baseOption` 是上版内容，提交时给出相对原谱的完整改动。试听、采用与撤销都在原窗口进行。
+
 **钢琴净书**　[从一行谱开始](docs/engraving/README.md) · [按曲名找 146 份谱例](docs/engraving/corpus/INDEX.md) · [用 Codex 看自己的谱](docs/ENGRAVING_SKILL.md)
 
 本分支优先用于个人钢琴编曲、读谱分析和净书辅助，兼容原有 MCP 工具并保留上游说明。请先阅读 [中文 Codex 安装与使用](docs/CODEX_SETUP.md)、[实现原理与钢琴扩展路线](docs/ARCHITECTURE_AND_PIANO.md) 和 [个人开发日志](CHANGELOG_PERSONAL.md)。下文 Claude Desktop 配置与历史示例属于上游资料；0.63 程序包从“视图 → AI 连接”配置 Codex，自带 MCP exe。源码运行使用 `scripts/install-codex.ps1`。

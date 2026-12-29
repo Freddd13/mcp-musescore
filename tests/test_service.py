@@ -56,7 +56,7 @@ class ServiceTest(unittest.IsolatedAsyncioTestCase):
         notes[0]["pitch"] = 99
         self.assertEqual(service.contexts[result["contextId"]]["scoreSnapshot"]["notes"][0]["pitch"], 60)
 
-    async def test_playback_reuses_matching_read_and_requests_pause_for_new_fields(self):
+    async def test_playback_reuses_matching_read_and_fetches_new_geometry(self):
         class Playing(Score):
             playing = False
             async def send_command(self, action, params=None):
@@ -73,8 +73,10 @@ class ServiceTest(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(cached["read"]["pages"], 0)
         self.assertEqual(cached["scoreSnapshot"], original["scoreSnapshot"])
         self.assertFalse(any(name == "arrangementRange" for name, _ in score.calls))
-        with self.assertRaises(ContextError):
-            await service.capture({"fields": ["geometry"]})
+        fresh = await service.capture({"fields": ["geometry"]})
+        self.assertEqual(fresh["read"]["pages"], 2)
+        self.assertTrue(any(name == "arrangementRange" and "geometry" in p["fields"]
+                            for name, p in score.calls))
 
     async def test_edit_during_read_discards_partial_context(self):
         score = Score()

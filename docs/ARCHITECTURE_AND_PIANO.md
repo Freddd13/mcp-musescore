@@ -27,7 +27,7 @@ QML 返回 `{status:"success",result:...}`；内层仍可能有 `error`，因此
 | 创作 | 音符、叠加和弦、休止、连音、歌词、添加乐器 | 原生自动规范时值可能拆成延音链，写后须读回 |
 | 乐谱编辑 | 插入/追加小节、删除选择、拍号、速度、撤销、批处理 | 跨小节/复调/连音等复杂编辑需要实际谱验证 |
 | 谱面预览 | 保留 show_score 的 VexFlow MCP App 和 get_score 的 LilyPond 文本 | VexFlow 无延音线和连音括号，拍号/布局近似；不是原生排版截图 |
-| 谱表/音色 | 保留原接口 | set_staff_mute 原代码意在修改可见性，但 MS3 无该属性，本轮明确报不支持；set_instrument_sound 只打开人工选择对话框 |
+| 谱表/音色 | 2.8.0 | list_score_staves 列出当前乐谱的谱表及乐器，open_instrument_dialog 打开乐器对话框。静音在混音器设置。 |
 
 尚无直接 MCP 工具写入指法、踏板曲线、力度曲线、SF2、Mixer、调律、版面样式或导出。QML 能读到的属性不等于已经封装了可用的工具。原 README 中 `set_title`、`add_lyrics_to_current_note` 也未注册，不能照示例调用。
 
