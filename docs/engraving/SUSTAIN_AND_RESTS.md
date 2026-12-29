@@ -1,4 +1,14 @@
-# 持续、休止与弧尾：先分清动作，再决定怎样省写
+# 写着休止，为什么还要让低音响着
+
+《如果有来生》第 132 至 135 小节，选择性延音踏板留住 A 八度，后来活动的声音可以停下来。保留 S.P. 和上下两条弧。弧落到休止符旁，仍然是在提示声音持续，不能当普通分句弧删掉。
+
+[查原工程两条弧、休止和踏板控制器](READING_CHECKS.md)
+
+[核对记录](sustain_rest_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 [R08全预览](POLONAISE_TECHNIQUE_READING.md)补135／315秒低部持续与活动上层，Hand muting／ord.另有作用范围。Gould332–333／337–338复读；特殊奏法、无声按键、手持与踏板持续分别核，不给用户m132新增脚法或线形选择。
 
@@ -191,3 +201,5 @@ A063 G低表开放弧无下一接收头，不能补成闭合tie；A064 M两次�
 ## 2026-10-31：共鸣背景不掩盖实际拍框架
 
 [Black／Blue](INTEGRATED_READING_BLACK_BLUE.md)：Blue O长全音与八分共处，跨表八分本身4q；不能从只见下部五头套自由段便利时值。Black C三连quarterrest属于组，J低部halfrest＋quarterrest后q3才入。
+
+</details>

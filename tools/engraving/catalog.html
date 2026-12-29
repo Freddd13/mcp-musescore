@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>钢琴净书 · 逐谱阅读</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.7 "Microsoft YaHei UI","PingFang SC",sans-serif;color:#232928;background:#faf9f5;--ink:#135e54;--line:#dddeda}
+body,h1,h2,p{margin:0}
+main{display:grid;grid-template-columns:minmax(290px,340px) minmax(0,1fr);max-width:1560px;margin:auto;height:100vh}
+aside{border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0;background:#f4f3ed}
+header{padding:22px 20px 14px}
+h1{font-size:23px;letter-spacing:.06em}
+h2{font-size:clamp(23px,3vw,34px);line-height:1.32;margin:8px 0 16px;font-family:Georgia,"SimSun",serif;text-wrap:balance}
+input,select,button{font:inherit;color:inherit;background:#fff;border:1px solid #c6cdca;border-radius:6px;padding:5px 11px}
+input{width:100%;margin:14px 0 10px}
+select,button,small{font-size:14px}
+small{font-variant-numeric:tabular-nums;color:#526662}
+button{cursor:pointer}
+button:hover:not(:disabled){border-color:var(--ink);color:var(--ink)}
+button:disabled{opacity:.45;cursor:default}
+a{color:var(--ink);text-underline-offset:.2em}
+nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.row{justify-content:space-between}
+#list{overflow:auto;border-top:1px solid var(--line);padding-bottom:30px}
+#list a{display:grid;grid-template-columns:48px 1fr;align-items:baseline;font-size:15px;padding:11px 18px;text-decoration:none;color:#303833;border-bottom:1px solid #e2e3dd}
+#list small{font:13px Consolas,monospace}
+#list a:hover{background:#edece6}
+#list [aria-current=true]{color:#104d45;background:#d9e9e1;box-shadow:inset 4px 0 var(--ink);font-weight:bold}
+article{overflow:auto;padding:32px clamp(20px,4vw,74px) 80px}
+#entry{max-width:1020px;margin:auto}
+#meaning{font-size:18px;line-height:1.92;max-width:44em;padding:2px 0}
+#links{gap:16px;font-size:14px;margin-top:16px}
+#controls{margin-top:24px;border-top:1px solid var(--line);padding:14px 0}
+#paper{display:block;background:white;border:1px solid var(--line)}
+img{width:100%;height:auto;display:block}
+details{margin-top:15px;font-size:14px}
+#metadata p{margin-top:6px;overflow-wrap:anywhere;color:#536760}
+#compare{border-left:3px solid #7ca99b;padding:3px 16px;max-width:48em;background:#eff5f1}
+#compare summary{font-weight:600;list-style-position:inside;padding:6px 0;color:var(--ink)}
+#pair{margin-bottom:10px;font-size:15px}
+summary{cursor:pointer}
+[hidden]{display:none!important}
+#empty{padding:16px 20px}
+@media(max-width:760px){
+ main{display:block;height:auto}aside{border-right:0}header{padding:12px 14px}
+ h1{font-size:20px}input{margin:8px 0}#list{max-height:155px;padding-bottom:5px}
+ #list a{padding:8px 14px}article{padding:22px 16px 42px}#meaning{font-size:16px}
+}
+</style>
+</head>
+<body>
+<main>
+<aside>
+<header>
+<h1>钢琴净书</h1>
+<input type="search" id="query" aria-label="查找谱例" placeholder="曲名、编号、读谱问题">
+<div class="row"><select id="state" aria-label="阅读进度"><option value="all">全部曲目</option><option value="read">已读</option><option value="partial">读了一部分</option><option value="pending">未读</option></select>
+<small id="count" aria-live="polite"></small></div>
+</header>
+<div id="list"></div>
+<p id="empty" hidden>没有找到。可试试“换手”“八度线”或“A080”。</p>
+</aside>
+<article id="detail">
+<div id="entry">
+<div class="row"><small id="source"></small><nav><button id="prev">上一篇</button><button id="next">下一篇</button></nav></div>
+<h2 id="title"></h2>
+<p id="meaning"></p>
+<details id="compare"><summary>对照着读</summary><p id="pair"></p></details>
+<nav id="links"></nav>
+<div id="controls" class="row">
+<nav><button id="back">上一页</button><select id="page" aria-label="跳到原谱页码"></select><button id="forward">下一页</button></nav>
+<small>点谱页可放大查看</small>
+</div>
+<a id="paper" target="_blank" rel="noopener"><img id="image" alt="原谱整页"></a>
+<details id="overview"><summary>整曲缩略图</summary><nav id="boards"></nav></details>
+<details id="metadata"><summary>原文件与初读关键词</summary><p id="filename"></p><p id="topics"></p></details>
+</div>
+</article>
+</main>
+<script type="application/json" id="scores"><!-- scores --></script>
+<script>
+const $ = id => document.getElementById(id)
+const all = JSON.parse($('scores').textContent)
+const norm = s => s.normalize('NFKC').toLowerCase().replace(/\s+/g,'')
+const search = all.map(c => norm([c.id,c.title,c.filename,c.advice,...c.topics].join(' ')))
+function link(parent,label,url) {
+  if(!url) return
+  const a = document.createElement('a')
+  a.textContent=label
+  a.href=url
+  a.target='_blank'
+  a.rel='noopener'
+  parent.append(a)
+}
+let items=[], current
+function compare() {
+  $('compare').hidden=!current.comparison
+  $('compare').open=!current.filename
+  $('pair').replaceChildren()
+  for(const part of current.comparison.split(/(A\d{3})/g)){
+    const other=all.find(c=>c.id===part)
+    if(!other){$('pair').append(part);continue}
+    const label='《'+other.title+'》'
+    if(current===other){$('pair').append(label);continue}
+    const a=document.createElement('a')
+    a.href='#'+other.id
+    a.textContent=label
+    a.title=other.id
+    a.onclick=()=>{
+      if(!items.includes(other)){
+        $('query').value=''
+        $('state').value='all'
+        filter()
+      }
+      select(other.id)
+    }
+    $('pair').append(a)
+  }
+}
+function showPage() {
+  const n=Number($('page').value), url=current.images?.[n]
+  if(current.pdf) $('links').firstElementChild.href=current.pdf+'#page='+n
+  $('back').disabled=n<=1
+  $('forward').disabled=n>=current.pages
+  $('paper').hidden=!url
+  if(url) {
+    $('paper').href=url
+    $('image').src=url
+    $('image').alt=current.title+' 第 '+n+' 页'
+  }
+}
+function select(id) {
+  const i=Math.max(0,items.findIndex(c=>c.id===id))
+  current=items[i]
+  $('detail').hidden=!current
+  $('empty').hidden=!!current
+  $('list').hidden=!current
+  if(!current) return
+  Array.from($('list').children).forEach((el,k)=>el.setAttribute('aria-current',k===i?'true':'false'))
+  const active=$('list').children[i], box=$('list')
+  const dy=active.getBoundingClientRect().top-box.getBoundingClientRect().top
+  if(dy<0 || dy+active.offsetHeight>box.clientHeight) box.scrollTop+=dy-20
+  $('title').textContent=current.title
+  const progress=current.state==='partial'?'　·　已读 '+current.read_pages+' 页':current.state==='pending'?'　·　未读':''
+  $('source').textContent=current.id+'　·　原谱 '+current.pages+' 页'+progress
+  $('meaning').textContent=current.advice
+  compare()
+  $('prev').disabled=i===0
+  $('next').disabled=i===items.length-1
+  $('prev').onclick=()=>location.hash=items[i-1].id
+  $('next').onclick=()=>location.hash=items[i+1].id
+  $('links').replaceChildren()
+  link($('links'),'打开原 PDF',current.pdf)
+  link($('links'),'逐谱笔记',current.note)
+  link($('links'),'初读记录',current.first)
+  $('page').replaceChildren()
+  for(let p=1;p<=current.pages;p++) $('page').add(new Option('第 '+p+' 页',p))
+  $('page').value=current.page
+  $('controls').hidden=!Object.keys(current.images||{}).length
+  showPage()
+  $('overview').hidden=!current.boards?.length
+  $('overview').open=false
+  $('metadata').hidden=!current.filename
+  $('metadata').open=false
+  $('filename').textContent=current.filename
+  $('topics').textContent=current.topics.join('、')
+  $('boards').replaceChildren()
+  current.boards?.forEach((url,j)=>link($('boards'),(j*6+1)+'–'+Math.min(j*6+6,current.pages)+' 页',url))
+  $('detail').scrollTop=0
+}
+function filter() {
+  const words=$('query').value.trim().split(/\s+/).map(norm)
+  items=all.filter((c,i)=>words.every(w=>search[i].includes(w))&&($('state').value==='all'||$('state').value===c.state))
+  $('count').textContent=items.length+' / '+all.length+' 份'
+  $('list').replaceChildren()
+  for(const c of items) {
+    const a=document.createElement('a'), id=document.createElement('small')
+    a.href='#'+c.id
+    id.textContent=c.id
+    a.append(id,c.title)
+    a.onclick=()=>select(c.id)
+    $('list').append(a)
+  }
+  select(location.hash.slice(1))
+}
+$('page').onchange=showPage
+$('back').onclick=()=>{$('page').selectedIndex--;showPage()}
+$('forward').onclick=()=>{$('page').selectedIndex++;showPage()}
+$('query').oninput=filter
+$('state').onchange=filter
+window.onhashchange=()=>select(location.hash.slice(1))
+filter()
+</script>
+</body></html>

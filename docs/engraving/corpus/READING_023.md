@@ -1,4 +1,42 @@
-# 逐谱阅读二十三：同曲比较的条件与层次
+# There is a Reason、This Game（2014）、This Game（2021）、to the beginning、To You, 2000… or… 20000…、Tokimeki Poporon
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** 把 [A131](#a131) 与 [A132](#a132) 的同名段落放在一起。先查两版的伴奏和跳转路线，确认弹法相同的部分，再谈哪一版的留白和分行更省眼力。
+
+<a id="a130"></a>
+## [A130　There is a Reason](../INTEGRATED_READING_WORLD_REASON.md#a130)
+
+第 4 页 G 开始是切分和弦配低音八分，下一行换成上干快音托住下干旋律。先认出旋律换到了哪一层，再决定力度和弧线往哪里放。
+
+<a id="a131"></a>
+## [A131　This Game（2014）](../INTEGRATED_READING_THIS_GAME.md#a131)
+
+第 3 页 D 段的长弧跨过小节线，低音的短弧却按每个音型分。让长弧交代整句，短弧交代反复的手势。对照新版时还要扣除编配差异。
+
+<a id="a132"></a>
+## [A132　This Game（2021）](../INTEGRATED_READING_THIS_GAME.md#a132)
+
+第 6 页第 2 行，D.S. 在左半行，尾声在右半行。先跳回第 3 页的 G，再从第 4 页的 To Coda 跳到尾声。尾声开头重写的一个升号得留着，免得误用第一次顺着弹时的四个升号。
+
+<a id="a133"></a>
+## [A133　to the beginning](../INTEGRATED_READING_BEGINNING_TO_YOU.md#a133)
+
+第 3 页 F 在行中改为 mf，低声部转成 non legato 八分音符。把提示放在这一串开始的地方，前面的连贯伴奏才不会被提前弹断。
+
+<a id="a134"></a>
+## [A134　To You, 2000… or… 20000…](../INTEGRATED_READING_BEGINNING_TO_YOU.md#a134)
+
+第 1 页两行谱表都从高音谱号开始。沿着跨表梁和 r.h. 去找接手音，保留下方的长和弦。随后换低音谱号时，再看新的音区。
+
+<a id="a135"></a>
+## [A135　Tokimeki Poporon](../INTEGRATED_READING_TOKIMEKI_UCHIAGE.md#a135)
+
+第 4 页上面的普通音符夹着三连音，下面仍是普通八分音符。让括号准确圈住局部三连，重音另管弹法，别把整拍都改成长短不均。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-19。A130–A135共40页全页审视，14页近读。PDF页码；原件只读。以下是可见排法和阅读理由，不是音符级校对或出版工作流考证。
 
@@ -51,3 +89,5 @@ p7 K长上干慢线覆盖两手三连运行，带休止的三连括号使读者�
 2026-10-30：[Beginning／To You十页整曲回查](../INTEGRATED_READING_BEGINNING_TO_YOU.md)，A133五页31系统、A134五页29系统；补H稳定14普通16、D32／H混合值、跨拍短弧、完整6含五攻击与部分3候选、F换号代价、短黑头至白头接收、J前Tempo I和末持续。20时值配方交叉核验；无新原生／适配。
 
 2026-10-30：[Tokimeki／Uchiage十二页整曲回查](../INTEGRATED_READING_TOKIMEKI_UCHIAGE.md)，7页38系统／5页30系统；核摇摆同步冲突、稳定活动、K跨表含休止3、J白黑时值、内层虚线与simile、引入处力度／八度及结尾。更正旧A136 F“三十二分”为十六分；26条局部时值核对，无新原生／适配。
+
+</details>

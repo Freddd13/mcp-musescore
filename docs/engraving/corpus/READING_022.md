@@ -1,4 +1,42 @@
-# 逐谱阅读二十二：拍子、触键与多层归属
+# 魂のルフラン、The Everlasting Guilty Crown、The Reluctant Heroes、The Rumbling、The Song of Aether、the WORLD
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** [A124](#a124) 的两个 non 分别提醒手和脚，[A128](#a128) 的两个还原号分别影响音高和读谱把握。删一个相似的记号之前，先想想演奏者会因此少知道什么。
+
+<a id="a124"></a>
+## [A124　魂のルフラン](../INTEGRATED_READING_TABI_TAMASHII.md#a124)
+
+第 2 页 B 的 non legato 管手指怎样离键，non Ped. 和后面的 con Ped. 管脚。把触键文字跟紧旋律，把踏板变化留在真正换脚的地方。
+
+<a id="a125"></a>
+## [A125　The Everlasting Guilty Crown](../INTEGRATED_READING_EVERLASTING_HEROES.md#a125)
+
+第 3 页 E 的长弧跨越两行谱表，上方全音符还在保持，中声部已经移动。到了 F，3 和 5 只管局部快音，别拿长弧的长度给数字定范围。
+
+<a id="a126"></a>
+## [A126　The Reluctant Heroes](../INTEGRATED_READING_EVERLASTING_HEROES.md#a126)
+
+第 4 页 G 前的引入已经要高八度。把 8 提前放到那一音，留住下干旋律的延音线。若只从段号开始画，最先几个音就会读错。
+
+<a id="a127"></a>
+## [A127　The Rumbling](../INTEGRATED_READING_RUMBLING_AETHER.md#a127)
+
+第 1 页 A 段，上干短音、下干切分和更低的细分同时出现。先跟着各自的梁数拍。六个八分音符究竟怎样分，要看拍号和重音放在哪里。
+
+<a id="a128"></a>
+## [A128　The Song of Aether](../INTEGRATED_READING_RUMBLING_AETHER.md#a128)
+
+第 1 页第 31 小节，D 的还原号取消调号里的升号，必须保留。第 33 小节 E 的还原号提醒前一小节临时变音已经失效。两处都先留着，后者才有讨论省写的余地。
+
+<a id="a129"></a>
+## [A129　the WORLD](../INTEGRATED_READING_WORLD_REASON.md#a129)
+
+第 4 页首行末的 D.S. 要和回跳后的路线一起读。下一行有尾声标记，E 却在行中才开始。给两个落点各留一点空白，别把它们当成同一处。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-19。A124–A129共35页全页审视、14页近读。下述页码为PDF页码，原件只读；排法理由是结合上下文的阅读解释，不冒充出版者亲述或原工程结构。
 
@@ -53,3 +91,5 @@ p7上部保持时，下部r.h.三连与短下降先行，K才进入强主题；�
 2026-10-30：[Rumbling／Aether整曲回查](../INTEGRATED_READING_RUMBLING_AETHER.md)补A127四页24系统与A128两页12系统。A127既有深化不重计；更正末二分接收后二分休止，E／F部分6／3与末16分别核。A128保3/4两两／6/8三三、小音组六头（m51三下＋三上）、首处低音保持与m68全上表8va；m30／31／35首宽格列候选，原因与收益待原生核。无新原生／播放／翻页或用户审美选择。
 
 2026-10-30：[WORLD十三页批次整曲回查](../INTEGRATED_READING_WORLD_REASON.md)中A129七页41系统，补I稳定八分、完整3／9／5、D.S.实际来路／To Coda顺跳接收、E前mf与末休止／琶音再接。初看部分3／5及32猜测已纠正；原生／播放／翻页未核。
+
+</details>

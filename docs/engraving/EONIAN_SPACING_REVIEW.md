@@ -1,4 +1,12 @@
-# EONIAN：下层复杂，是否就足以解释上层的不均匀
+# 《EONIAN》上面的快音值得调吗？
+
+可以稍调，优先级低。下面复杂，确实会让几处空隙变宽。逐拍比对后，仍有些差异找不到必须占位的符号。试排时只动这些地方，两手相遇的拍子先留住。
+
+[核对记录](eonian_spacing_review_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-31。接[整曲回查的未解项](INTEGRATED_READING_EONIAN_EUTERPE.md#3-另一份官谱仍可提出间距候选)，复看A040《EONIAN》p6完整页及第5系统中小节，核四组三音型与下表实际占位。Gould p39–41完整图文复读；五次看图中三张在内存生成，另两张复用旧图。[证据与计算](eonian_spacing_review_evidence.json)保留坐标、范围及检查方法。
 
@@ -49,3 +57,5 @@ Gould p39–40用压缩的时值比例保持节奏相对长短，p40要求同值
 本轮完成**4/4拍组、14/14所列字形对**的局部核查。官谱146/146、Gould696/696和资源16/25均无新增覆盖，固定迁移8类不增加；没有新增原生条件、用户组合轮、字体或软件适配。原PDF／MSCZ只读，所有旧发布标签及证据保持。
 
 相关阅读：[间距取舍](SPACING_DECISIONS.md) · [具体判断入口](JUDGMENT_GUIDE.md) · [同型三宽原生研究](FIVE_FOUR_SPACING_STUDY.md) · [进度与计划](STATUS_AND_ROADMAP.md)
+
+</details>

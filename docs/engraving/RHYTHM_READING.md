@@ -1,4 +1,16 @@
-# 节拍怎样显露：连梁、休止、切分与换拍
+# 哪些拍子要看得见
+
+先拍着拍子读一次。长音从拍上开始，熟悉的节奏通常整写更顺。若从拍前抢进，跨过强拍还要接新的短音，拆开并加延音线能省去心算。七八个音挤在同一束时，再用内层符梁提示分组。
+
+[《Mixed Nuts》两种长音的写法](INTEGRATED_READING_MIXED_NUTS.md) · [持续音跨过小节线](BEAM_ACROSS_BAR_READING.md)
+
+![哪些拍子要看得见 · 自制谱例 1](fixtures/long-short-triplets.png)
+
+![哪些拍子要看得见 · 自制谱例 2](fixtures/long-short-split-beams.png)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 新增[复拍子续核](LAYERED_COMPOUND_READING.md)：History Maker的Tempo di valse未改6/8，Merry有真正拍号／单位变化。Gould169–172允许分组自身表达异重音，无须一律另加重音；Moon m6／m8显拍仍列记法比较，保原时值与快组。
 
@@ -392,3 +404,5 @@ C四分后24个32；H16个16；p2则附点8休止、1个16、12个16。G首16休
 ## 2026-10-31：全组曲候选与误报共同检索
 
 [A005全曲回查](MEDLEY_200_CLOSEOUT.md#3-主要疑点怎样收束)集中七类非标准占时比例候选、P首6的4.5q／4q冲突、部分3范围，以及可保的11:8和完整5／6／9。先核单位、前缀、休止及接收，再核两手时间；完整比例与短括号分别补占时和范围。p149四分前缀、p147独立完整5、p129四拍rubato均作为拒绝自动改写的反例。
+
+</details>

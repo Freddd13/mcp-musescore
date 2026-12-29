@@ -1,4 +1,20 @@
-# Gurenge／Hacking to the Gate：先认重复的写法，再看间距与持续
+# 《红莲华》与《Hacking to the Gate》
+
+<a id="a053"></a>
+## A053　红莲华
+
+第 4 页 F 段把 p sub. 连着读，突然收弱的时点才清楚。旁边的 mp 另有对象，尾声跳转也还要找，别把三处挤成一排。
+
+<a id="a054"></a>
+## A054　Hacking to the Gate
+
+第 5 页 G 段，连续八分音符下方有长音一直留着。沿八分音符看疏密，沿长音的弧看持续，后者经过小节线也不用重新弹。
+
+[按曲名查谱](corpus/INDEX.md) · [原页与核对记录](gurenge_hacking_closeout_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>展开逐页笔记和谱例细节（按当时的研究日期保存）</summary>
 
 2026-10-27，单代理整曲问题回查A053、A054各六页。完整看12页、69个双谱表行及48处系统行放大图；A053 p4末行有跳转前与Coda两个分开的系统片段，行数不等于片段数。新读Gould p449–460十二实质页，复读十五页。[证据](gurenge_hacking_closeout_evidence.json)保存图页、源字符／图元及16处局部计量核查，原件只读。
 
@@ -59,3 +75,5 @@ Gould p234–235的重复段状态提醒可支持回查，但D.S.／Coda的具�
 A054源音乐子集名为Chaconne；A053音乐子集被标为FE开头名称，本批不凭外观认定其完整字体家族。没有提取嵌入字体或联络字体任务。
 
 目录问题回查现 **54/146，余92份**；教材 **575/696＝534实质＋41辅助，余121页**。资源11/25余14项、迁移8/8、用户组合0/1及准备2/4保持；下一批按未查清单从A057继续，声乐后文接p461。本批没有新原生候选或软件适配。[skill](../../skills/piano-engraving/SKILL.md)与[完整计划](STATUS_AND_ROADMAP.md)继续可用。
+
+</details>

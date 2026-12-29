@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "scope_revision": 2,
-  "as_of": "2026-11-03",
-  "goal_status": "trial_ready",
-  "goal": "理解全部新官谱及已有资料的排版理由，形成可迁移判断、持续可用的知识库与skill；后续自动净书适配本阶段不做。",
-  "counting_policy": "数量是阅读／核查覆盖，不是理解百分比。渲染、取得、文本索引、格式通过均不算学会；复读不重算首次覆盖。",
-  "scope_policy": "2026-11-03用户明确暂缓外部资料补齐，先收尾并发布1.0初版供试用；原25项资料及9项缺口保留，后续按实际需要迭代。自动净书开发待用户试用认可后启动。",
+  "as_of": "2026-12-29",
+  "goal_status": "in_use",
+  "goal": "看懂钢琴谱为什么这样排，找出会让人犹豫的地方，给出可以保留或调整的具体理由。",
+  "counting_policy": "按看过的原页和做过的试验计数。同一页重读不重复计数。",
+  "scope_policy": "按原计划保留 25 项资料，R07 至 R15 暂缓。现在先用实际谱例检验读谱判断。",
   "corpus": {
     "inventory": "corpus/inventory.json",
     "first_pass": "corpus/reviews.json",
     "planned_scores": 146,
     "planned_pages": 1135,
-    "closeout_definition": "逐份复核首轮笔记的排法理由、适用条件、矛盾与未解问题；有缺口则追原页／规范，记录保留、改进或未知。不是再生成一套图。",
+    "closeout_definition": "每份谱都回查初读记录，按具体页和演奏动作说明取舍。仍有疑问时写清缺少的原始资料。",
     "closeout_completed_ids": [
       "A098",
       "A067",
@@ -2835,7 +2835,7 @@
   "resources": {
     "source_note": "RESOURCE_PLAN_MAPPING.md",
     "planned_items": 25,
-    "completion_definition": "完成该行明确的公开材料范围；YMD／ICS只核公开纲要／样本，不代表学过付费课程。未取得项保留，不以链接代替内容。 用户2026-11-03决定暂缓R07–R15，保留原分母和实际阅读状态，不作为1.0首版发布阻塞。",
+    "completion_definition": "按各条列明的公开材料范围计算。YMD 和 ICS 只查了公开纲要或样页。R07 至 R15 目前暂缓。",
     "items": [
       {
         "id": "R01",
@@ -3288,14 +3288,14 @@
     }
   },
   "release": {
-    "version": "1.0.0",
-    "tag": "engraving-v1.0.0",
-    "stage": "initial-trial",
+    "version": "1.1.0",
+    "tag": "engraving-v1.1.0",
+    "stage": "revised-guide",
     "source_skill": "../../skills/piano-engraving/SKILL.md",
     "release_notes": "../ENGRAVING_RELEASES.md",
     "planned_topics": 20,
-    "working_branch_note": "1.0首版知识库／skill，用户试用；外部余9项暂缓。",
-    "evidence": "release_1_0_0_evidence.json"
+    "working_branch_note": "按读谱问题和曲名查找。实测与早期笔记另存。",
+    "evidence": "release_1_1_0_evidence.json"
   },
   "last_study_batch": {
     "new_deep_scores": 0,
@@ -3309,78 +3309,41 @@
     "supplemental_element_reference_pages_read": 0,
     "new_complete_resource_scopes": 0,
     "new_skill_transfer_scenarios": 0,
-    "new_native_candidate_scenarios": 0,
+    "new_native_candidate_scenarios": 1,
     "new_user_integrated_rounds": 0,
     "new_source_media": 0,
-    "new_native_diagnostic_conditions": 0,
-    "native_CLI_calls": 0,
-    "book_reread_pages": 0,
-    "official_score_reread_pages": 0,
+    "new_native_diagnostic_conditions": 4,
+    "native_CLI_calls": 68,
+    "book_reread_pages": 6,
+    "official_score_reread_pages": 5,
     "official_system_views_reused": 0,
-    "date": "2026-11-03",
-    "scope": "按用户新范围收束首版：入口去历史噪声、30段条件按需读取、缺口分类、使用／安装与发布包核查。无新增阅读覆盖。",
+    "date": "2026-12-29",
+    "scope": "改写逐谱笔记和审谱说明。复查《如果有来生》的渐强和踏板，补做两手一起调间距的对照。",
     "new_all_score_closeout_ids": [],
     "new_complete_resource_ids": [],
     "notes": [
-      "V1_TRIAL.md",
+      "READING_CHECKS.md",
+      "SHARED_SPACING.md",
       "ITERATION_BACKLOG.md"
     ],
-    "review_evidence": "release_1_0_0_evidence.json",
+    "review_evidence": "release_1_1_0_evidence.json",
     "software_adaptation": false,
     "new_public_preview_readings": 0,
     "public_preview_rereads": 0,
     "public_preview_cells_read": 0,
     "focused_preview_rechecks": 0,
-    "failed_style_override_probes": 0
+    "failed_style_override_probes": 0,
+    "native_call_scope": "按保留的导出结果和重开副本统计，含自制练习的前期尝试。原谱复查只记文中指明的关键页。"
   },
   "latest_native_study": {
-    "reference": "AVID_WIDTH_BUDGET.md",
-    "evidence": "avid_width_budget_evidence.json",
-    "source_page_input_measures": [
-      18,
-      18
-    ],
-    "boundary_context": [
-      2,
-      2
-    ],
-    "whole_page_comparison": [
-      1,
-      1
-    ],
-    "six_row_structure": [
-      1,
-      1
-    ],
-    "structural_save_reload": [
-      1,
-      1
-    ],
-    "target_heads": [
-      633,
-      633
-    ],
-    "context_heads": [
-      84,
-      84
-    ],
-    "context_records_each": 768,
-    "native_CLI_calls": 31,
-    "raw_layout_readbacks": 8,
-    "candidate_readbacks": 5,
-    "final_target_pages": 1,
-    "final_target_systems": 6,
-    "intact_target_pages": 2,
-    "intact_target_systems": 7,
-    "ordered_channel_events_equal": 1207,
-    "split_full_MIDI_bytes_equal": true,
-    "MIDI_time_signature_equal_to_intact": false,
-    "S_note_intersections": 0,
-    "S_beam_intersections": 0,
-    "S_stem_crossings": 5,
-    "raw_fifth_row_reserve_mm": 0.04851,
-    "user_adopted": false,
-    "software_adaptation": false
+    "reference": "SHARED_SPACING.md",
+    "evidence": "shared_spacing_evidence.json",
+    "description": "八处共同起音仍对齐。三个降号前的空白少了约 0.31 毫米，保留原排法。",
+    "original_fixture": true,
+    "reported_variants": 4,
+    "reopened_variants": 2,
+    "full_midi_identical": true,
+    "user_adopted": false
   },
   "native_study_history": [
     {
@@ -4162,6 +4125,55 @@
       "user_adopted": false,
       "new_public_assets": 0,
       "software_adaptation": false
+    },
+    {
+      "reference": "AVID_WIDTH_BUDGET.md",
+      "evidence": "avid_width_budget_evidence.json",
+      "source_page_input_measures": [
+        18,
+        18
+      ],
+      "boundary_context": [
+        2,
+        2
+      ],
+      "whole_page_comparison": [
+        1,
+        1
+      ],
+      "six_row_structure": [
+        1,
+        1
+      ],
+      "structural_save_reload": [
+        1,
+        1
+      ],
+      "target_heads": [
+        633,
+        633
+      ],
+      "context_heads": [
+        84,
+        84
+      ],
+      "context_records_each": 768,
+      "native_CLI_calls": 31,
+      "raw_layout_readbacks": 8,
+      "candidate_readbacks": 5,
+      "final_target_pages": 1,
+      "final_target_systems": 6,
+      "intact_target_pages": 2,
+      "intact_target_systems": 7,
+      "ordered_channel_events_equal": 1207,
+      "split_full_MIDI_bytes_equal": true,
+      "MIDI_time_signature_equal_to_intact": false,
+      "S_note_intersections": 0,
+      "S_beam_intersections": 0,
+      "S_stem_crossings": 5,
+      "raw_fifth_row_reserve_mm": 0.04851,
+      "user_adopted": false,
+      "software_adaptation": false
     }
   ],
   "latest_judgment_review": {
@@ -4358,30 +4370,14 @@
     }
   ],
   "latest_library_query": {
-    "evidence": "release_0_22_0_evidence.json",
+    "evidence": "release_1_1_0_evidence.json",
     "guide": "../ENGRAVING_SKILL.md",
     "curated_known_source_cases": 5,
     "planned_curated_cases": 5,
-    "CLI_regression_tests": 6,
-    "planned_CLI_regressions": 6,
-    "scope": "20入口、既有五类来源与六项回归保持；新m97／端点整页问题定位另核，不计独立净书判断准确率。",
-    "new_known_source_smoke_cases": 2,
-    "latest_supplemental_query_check": {
-      "evidence": "avid_outside_numeral_evidence.json",
-      "targeted_queries": [
-        2,
-        2
-      ],
-      "topic_routes": [
-        6,
-        6
-      ],
-      "CLI_regressions": [
-        6,
-        6
-      ],
-      "scope": "Known-source retrieval/format checks; musicalmeaningandnativegeometryseparate."
-    }
+    "CLI_regression_tests": 10,
+    "planned_CLI_regressions": 10,
+    "numbered_scores_checked": 146,
+    "scope": "按 146 个编号逐一查找正文，并核对 20 个专题的文件。旧测量用 --notes 搜索。"
   },
   "next_native_batch": {
     "reference": "TUPLET_OWNERSHIP_STUDY.md",
@@ -4436,7 +4432,7 @@
       "evidence": "clef_in_group_evidence.json",
       "scope": "复杂真实梁内换号的保留理由与替代代价；此前不可避免措辞过强，未证明精确位置唯一最优。"
     },
-    "scope": "余9项R07–R15保持。R07/R08/R09预览118/118、82/82、32/32，R11两部分68/68＋165/165，R12预览117/117已看；完整讲解／连续细步骤、细小校勘及其它缺口继续保留，不重复无变化的失败入口。 R13预览现已89/89，仍partial。取舍建议未获用户确认，固定资料范围未改变。 R14三部分预览现188/188，仍partial；完整声音和连续步骤缺口保留。",
+    "scope": "R07 至 R15 共九项暂缓。每项已知的内容与具体缺口见 ITERATION_BACKLOG.md。",
     "pending_local_file_path_question": false,
     "unchanged_access_path_retries_planned": 0,
     "latest_available_supplement": "ARPEGGIO_TUTORIAL_READING.md",
@@ -5384,10 +5380,103 @@
     }
   ],
   "next_stage": {
-    "status": "user_trial",
+    "status": "case_review",
     "initial_release": "engraving-v1.0.0",
     "external_reading": "deferred",
-    "software_development": "requires user trial acceptance and scope confirmation",
+    "software_development": "已能查看布局、比较局部排法和保存副本。复杂换行或交换格式的困难按实际例子单独处理。",
     "reference": "ITERATION_BACKLOG.md"
+  },
+  "latest_reading_checks": {
+    "date": "2026-12-29",
+    "reference": "READING_CHECKS.md",
+    "source_ids": [
+      "A080",
+      "A098",
+      "A137"
+    ],
+    "user_measures": [
+      97,
+      132,
+      133,
+      134,
+      135
+    ],
+    "gould_printed_pages": [
+      43,
+      210,
+      211,
+      323,
+      324,
+      325
+    ],
+    "new_corpus_pages": 0,
+    "native_midi_exports": 4,
+    "more_cases": [
+      "A087",
+      "A138",
+      "A140"
+    ]
+  },
+  "prior_study_batch": {
+    "new_deep_scores": 0,
+    "new_deep_pages": 0,
+    "new_all_score_closeouts": 0,
+    "new_all_score_closeout_pages": 0,
+    "new_unique_ledger_book_pages": 0,
+    "new_substantive_book_pages": 0,
+    "new_reference_table_pages": 0,
+    "new_ancillary_book_pages": 0,
+    "supplemental_element_reference_pages_read": 0,
+    "new_complete_resource_scopes": 0,
+    "new_skill_transfer_scenarios": 0,
+    "new_native_candidate_scenarios": 0,
+    "new_user_integrated_rounds": 0,
+    "new_source_media": 0,
+    "new_native_diagnostic_conditions": 0,
+    "native_CLI_calls": 0,
+    "book_reread_pages": 0,
+    "official_score_reread_pages": 0,
+    "official_system_views_reused": 0,
+    "date": "2026-11-03",
+    "scope": "按用户新范围收束首版：入口去历史噪声、30段条件按需读取、缺口分类、使用／安装与发布包核查。无新增阅读覆盖。",
+    "new_all_score_closeout_ids": [],
+    "new_complete_resource_ids": [],
+    "notes": [
+      "V1_TRIAL.md",
+      "ITERATION_BACKLOG.md"
+    ],
+    "review_evidence": "release_1_0_0_evidence.json",
+    "software_adaptation": false,
+    "new_public_preview_readings": 0,
+    "public_preview_rereads": 0,
+    "public_preview_cells_read": 0,
+    "focused_preview_rechecks": 0,
+    "failed_style_override_probes": 0
+  },
+  "prior_library_query": {
+    "evidence": "release_0_22_0_evidence.json",
+    "guide": "../ENGRAVING_SKILL.md",
+    "curated_known_source_cases": 5,
+    "planned_curated_cases": 5,
+    "CLI_regression_tests": 6,
+    "planned_CLI_regressions": 6,
+    "scope": "20入口、既有五类来源与六项回归保持；新m97／端点整页问题定位另核，不计独立净书判断准确率。",
+    "new_known_source_smoke_cases": 2,
+    "latest_supplemental_query_check": {
+      "evidence": "avid_outside_numeral_evidence.json",
+      "targeted_queries": [
+        2,
+        2
+      ],
+      "topic_routes": [
+        6,
+        6
+      ],
+      "CLI_regressions": [
+        6,
+        6
+      ],
+      "scope": "Known-source retrieval/format checks; musicalmeaningandnativegeometryseparate."
+    }
   }
 }

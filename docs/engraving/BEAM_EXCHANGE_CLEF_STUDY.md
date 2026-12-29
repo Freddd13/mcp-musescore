@@ -1,4 +1,14 @@
-# 跨表梁的交换反例与组内换号：保住读法需要哪些信息
+# 跨表梁导出后，原来的断口还在吗？
+
+带着同一串音从头读到尾，核对在哪个音换表、何处换谱号、哪一层梁断开。MuseScore 自己保存再打开和经 MusicXML 导出再导入，得到的细节可能不同。交付哪种文件，就打开哪种看。
+
+![跨表梁导出后，原来的断口还在吗？ · 自制谱例 1](fixtures/mixed-beam-exchange-comparison.png)
+
+[核对记录](beam_exchange_clef_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-31。**原生局部修改与MusicXML往返要分开验。** 本批完成6/6个原创条件，证实同一组的音高、实际时值和起音保持时，交换仍可改变声部所属谱表、干向和第二层梁断口。单变量输入分别恢复了断口与两向干，指出后续需保护的具体信息；没有修改软件、插件、MCP或用户原件。
 
@@ -76,3 +86,5 @@ MusicXML的[beam](https://www.w3.org/2021/06/musicxml40/musicxml-reference/eleme
 原创输入可直接打开：A[原生源](fixtures/mixed-beam-exchange-source.mscx)、B[归属对照](fixtures/mixed-beam-exchange-owner-control.mscx)、[显式层级XML](fixtures/mixed-beam-exchange-explicit-layers.musicxml)、[自动梁向XML](fixtures/mixed-beam-exchange-auto-direction.musicxml)；[样式](fixtures/mixed-beam-exchange-style.mss)仅固定实验字体与单位，不作为个人净书样式推荐。它们与图均为本项目原创CC0；原书、官谱及用户谱不随Git分发。
 
 下一步独立研究跨表连音括号的自动通道及可控局部端点，再补不可避免组内换号的实际正面情境；剩余九项资料继续按原范围补读。本轮浏览器清单确认已有公开预览标签，正文两次观察超时，未另建／替换标签，也未新增R10谱例阅读。官谱146/146、1135/1135页，Gould696/696查阅覆盖、资料16/25余9、用户组合1/1保持；本阶段适配0，完整计划见[进度报告](STATUS_AND_ROADMAP.md)。
+
+</details>

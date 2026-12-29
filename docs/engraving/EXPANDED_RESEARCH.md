@@ -1,4 +1,10 @@
-# 扩大研究：从出版谱的读法到净书判断
+# 把一串音看成几个手上动作
+
+第一次读谱时，眼睛会先认出反复出现的梁和音型。重现时保留这些熟悉的形状，变化处让读者看到哪一个音、哪一拍变了。若每次都把所有音重新平均分开，反而很难借前面的经验往下读。
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-09。主计划：[ENGRAVING_PLAN](../ENGRAVING_PLAN.md)。本轮扩充阶段A的材料和例外，未修改原谱或实施净书功能。新增21例E15–E35、12张规则R15–R26；累计35例、26张规则卡。
 
@@ -88,3 +94,5 @@ lit/My Soul部分BaseFont是CID泛名，This Game包含混淆名；不能据此�
 可复现实验脚本由字体线维护：[verify_bracket_branch.py](../../fonts/kumo-engrave/verify_bracket_branch.py)。其私有生成证据为 `fonts/kumo-engrave/dist/bracket-cause-probe/report.json` 及同目录PNG；生成文件不纳入本线提交。这补充的是字体名称/布局的诊断验证，不改变前述规范学习和打印验收的覆盖状态。
 
 原始谱与书籍只读，参考截图/全文索引留在本机隔离目录。私人图集：`E:\programming\funcodes\mcp-musescore\tmp\engraving\legacy-2026-10-08\engraving_expansion\atlas.html`，含48幅定位裁图与解释，可筛选案例。不提交书或谱的页面、嵌入字体、OCR全文。
+
+</details>

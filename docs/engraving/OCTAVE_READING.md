@@ -1,4 +1,14 @@
-# 八度线：范围、音区轮廓与空表的连带效果
+# 八度线管到哪个音
+
+先看哪一行谱表在变音区，再指出第一个恢复原音区的音。《ninelie》第 4 页 G 前，同一谱表还有从前面延来的音，不能只按符干方向决定谁升八度。必要时分谱表，或明确限定仍按原音区弹的声部。
+
+[《ninelie》第 4 页](INTEGRATED_READING_NINELIE.md) · [尾声多出一行空谱表的原因](USER_COMBINED_REVIEW.md)
+
+[核对记录](octave_reading_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-27[Legato拉威尔案例](LEGATO_RAVEL_READING.md)：Borodine m87八度跨行，源末钩x316.763位于m90二分和弦之后、四分休止之前；纠正整页初看时估到m89的终点。保m90和弦，不延到m91，也不由行末直接取消。
 
@@ -306,3 +316,5 @@ IRIS p4s6短8va只包七连，长slur跨更大范围；Kaibutsu开头a tempo先�
 ## 2026-10-31：音组中途开始及尾音退出
 
 [A005第十三章](MEDLEY_200_CH13.md)：B p147s6的8va从六连第四头开始，含独立q3八分，排q3.5尾8；C p148s3 q1起，至末barq2接收后结束，尾8在外。F黑键gliss.上部另有局部8va；不吸到整组、不连带下表。
+
+</details>

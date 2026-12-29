@@ -1,4 +1,42 @@
-# 逐谱阅读十四：多层节奏不能共用一把等距尺
+# Kimi no Shiranai Monogatari、Kizuna Music、KonoSuba 组曲、Kuchizuke Diamond、Kura Kura、Kuusou Mesorogiwi
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** 先比 [A076](#a076) 和 [A081](#a081)，分清轮流演奏和同时均分。再比 [A079](#a079) 和 [A080](#a080)，找跨过小节线后的第一个新音。这两步能避免把另一只手的延音当成一次新的合奏。
+
+<a id="a076"></a>
+## [A076　Kimi no Shiranai Monogatari](../INTEGRATED_READING_KIMI_KIZUNA.md#a076)
+
+第 4 页 I 段，低声部弹三连音时，上面在休止。换到上面弹四个十六分音符，下面是一个四分音符。两种细分轮流出现，这一拍不用练三对四。
+
+<a id="a077"></a>
+## [A077　Kizuna Music](../INTEGRATED_READING_KIMI_KIZUNA.md#a077)
+
+第 3 页 E 前的一条梁，前四个是普通三十二分音符，后五个才是五连音。让数字贴近后半组，读者才知道从哪里改数五份。
+
+<a id="a078"></a>
+## [A078　KonoSuba 组曲](../INTEGRATED_READING_KONOSUBA_KUCHIZUKE.md#a078)
+
+第 5 页 J 的双音前有许多临时变音。先顺着下一组的升降号往左看，前一个音后面看似多出的空白正好给它们让路。
+
+<a id="a079"></a>
+## [A079　Kuchizuke Diamond](../INTEGRATED_READING_KONOSUBA_KUCHIZUKE.md#a079)
+
+第 4 页 J 开始的三个小节，低音每三个八分音符连一束。第三束和第六束跨过小节线，仍是普通八分音符。保留这条梁，才能一眼认出反复的动作。
+
+<a id="a080"></a>
+## [A080　Kura Kura](../INTEGRATED_READING_KURA_KUUSOU.md#a080)
+
+第 4 页第二行，标 8 的快音跨过小节线。下方和弦从前面延过来，不能拿它当作双手同时落键的证据。第 6 页的 No Bounce 从前一小节末八分就开始了。
+
+<a id="a081"></a>
+## [A081　Kuusou Mesorogiwi](../INTEGRATED_READING_KURA_KUUSOU.md#a081)
+
+第 5 页第 3 行，上面六个、下面五个落在同一段时间里。两手从同一点出发，到下一拍再聚齐。中途要看清谁先谁后，别把最近的两个符头推成一列。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-19。A076–A081共45页全页审视，16页近读；PDF页码，原件只读。规范联系以已读Gould和专题为限，不从成品猜软件声部ID或人工操作。
 
@@ -67,3 +105,5 @@
 2026-10-29：A078／A079完成[15页整曲问题回查](../INTEGRATED_READING_KONOSUBA_KUCHIZUKE.md)、89系统；核J／K前缀与共时列、J跨小节普通八分三音组、H保换号、Q部分梁三连及M大拍。首批计数保持，新候选与未解项见新文。
 
 2026-10-29：A080／A081完成[13页整曲问题回查](../INTEGRATED_READING_KURA_KUUSOU.md)、76系统；保稳定活动与真6对5，核H跨线比例疑点／同页半小节跨行，修正L节奏图及M局部取消的起点。原首批计数保持。
+
+</details>

@@ -1,4 +1,18 @@
-# 连音的简洁与层级：让读者知道怎样数，而不是只减少数字
+# 连音数字数的是几份时间
+
+先看这一组占多长，再把长音、短音和休止折成同一种单位。一个长音能占两份，一个和弦只占一个起音位置。数到六份时，纸上完全可能只有五个符头。
+
+[数字与括号](PARTIAL_TUPLET_BRACKETS_STUDY.md) · [首休止占两份](M97_GROUP_BOUNDARY_TRANSFER.md) · [跨线怎样数](READING_CHECKS.md)
+
+![连音数字数的是几份时间 · 自制谱例 1](fixtures/tuplets-all-shown.png)
+
+![连音数字数的是几份时间 · 自制谱例 2](fixtures/tuplets-selective-clear.png)
+
+[核对记录](tuplet_reading_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-31[m97真实迁移](M97_TUPLET_TRANSFER.md)已完成1/1：B4留在下表使六连组界清楚，新增四条加线；左钩对齐首休止、普通尾音在外。局部端点还触发本页最大0.328sp谱表再分配，音乐及其它七页保持；比较候选待用户视觉选择，旧仅伸长右端的采用倾向仍撤回。
 
@@ -192,3 +206,5 @@ A068 G首十六分休止，8音占3/4四分拍，等价8:6三十二分；后三�
 ## 2026-10-29：部分三连、完整七连及少一次攻击
 
 [Melissa M／Merry N与K](INTEGRATED_READING_MELISSA_MERRY.md)：M三连后普通8同主梁，优先短3括号；N七7:4八分独立成梁，后两普通8另梁，保裸7。K下部四分＋八分及后六八分均为三连细分，八次攻击对应九单位，源列索引0、2–8与上部相合。
+
+</details>

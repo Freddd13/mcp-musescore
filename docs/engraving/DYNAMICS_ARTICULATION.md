@@ -1,4 +1,18 @@
-# 力度与奏法：通道可以连续，归属必须贴音
+# 力度写给谁，奏法贴在哪个音上
+
+两手一起变化，力度放在两谱表之间通常最清楚。若上面还在轻轻伴奏，下面的旋律要突出，就让记号分别靠近对应声部。断奏点和重音逐个跟着音走，拉成一条直线反而可能让人认错对象。
+
+[一个渐强同时改变九个音的实例](READING_CHECKS.md) · [跨行的渐弱怎样写](LONG_DYNAMIC_TEXT_STUDY.md)
+
+![力度写给谁，奏法贴在哪个音上 · 自制谱例 1](fixtures/articulation-ownership.png)
+
+![力度写给谁，奏法贴在哪个音上 · 自制谱例 2](fixtures/articulation-flat-dots-rejected.png)
+
+[核对记录](dynamics_articulation_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 [dim.图形与时间范围](AETHER_ENTRY_CLEARANCE.md)：m30首列右移约0.322sp，文字及线起点同步，末端仍在m32 q1.5；MIDI与四力度保持。移动真实时间段能保相关标记归属，仍按导出图和逻辑起止各自核对。
 
@@ -289,3 +303,5 @@ Kaibutsu G上行干和弦mp、下行干旋律mf、低部稍后f入口各保位�
 ## 2026-10-31：保持音旁的力度变化与末端等待
 
 [A005第十三章](MEDLEY_200_CH13.md)：B p148s2第四bar sfz在q0，mp在q1下部8，不能挪到上部下一头或造重奏。G末低whole的r.h.、重音与延长同上表延长rest共同读；长弧、tie、声音保持和等待各有用途。
+
+</details>

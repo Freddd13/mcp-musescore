@@ -337,9 +337,16 @@ def check_codex_skills(application: str | None, configure: bool = False) -> list
         matches = _matches_digest(contents, expected) if installed and expected and not installed_portable else None
         version = pinned if matches else _skill_version(contents) if installed else ""
         library_version = ""
-        if matching:
-            library_version = pinned or _research_manifest(
-                matching / "docs/engraving/release_1_0_0_evidence.json").get("version", "")
+        if matching and pinned:
+            library_version = pinned
+        elif matching:
+            library_root = (matching / library).parent
+            release = _research_manifest(library_root / "progress.json").get("release")
+            if isinstance(release, dict) and isinstance(release.get("version"), str):
+                library_version = release["version"]
+            if not library_version:
+                library_version = _research_manifest(
+                    library_root / "release_1_0_0_evidence.json").get("version", "")
         reports.append({
             "name": name, "label": label, "installed": installed,
             "skill": str(skill), "source": str(skill.resolve()) if installed else "",

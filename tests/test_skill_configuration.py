@@ -11,6 +11,26 @@ from src import runtime
 PIN = "piano-expression-0.3.3"
 
 
+@pytest.mark.parametrize("release, expected", [
+    ({"version": "1.1.0"}, "1.1.0"),
+    (None, "1.0.0"),
+    ({"version": 123}, "1.0.0"),
+])
+def test_engraving_version_uses_the_active_library(tmp_path, monkeypatch, release, expected):
+    monkeypatch.setattr(Path, "home", classmethod(lambda cls: tmp_path))
+    monkeypatch.setenv("MCP_MUSESCORE_DIR", str(tmp_path))
+    skill = tmp_path / "skills/piano-engraving"
+    skill.mkdir(parents=True)
+    (skill / "SKILL.md").write_text("# Example", encoding="utf8")
+    library = tmp_path / "docs/engraving"
+    library.mkdir(parents=True)
+    (library / "README.md").write_text("# Test", encoding="utf8")
+    (library / "progress.json").write_text(json.dumps({"release": release}), encoding="utf8")
+    (library / "release_1_0_0_evidence.json").write_text('{"version":"1.0.0"}', encoding="utf8")
+    report = next(r for r in runtime.check_codex_skills(None) if r["name"] == "piano-engraving")
+    assert report["researchVersion"] == expected
+
+
 @pytest.fixture
 def expression_release(tmp_path, monkeypatch):
     home = tmp_path / "user"

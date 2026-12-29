@@ -1,4 +1,15 @@
-# A Link to the Past Medley：组曲怎样让人连续读下去
+# 《A Link to the Past Medley》
+
+<a id="a008"></a>
+## A008　A Link to the Past Medley
+
+第 7 页 Q 到 R，读者要一边弹下方，一边等上方回来。留住上方休止和回来的位置，稀疏的几拍也给演奏者留出了数拍的参照。
+
+[按曲名查谱](corpus/INDEX.md) · [原页与核对记录](link_medley_reading_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>展开逐页笔记和谱例细节（按当时的研究日期保存）</summary>
 
 2026-10-23。A008，9页全部复读，并看13处前后文裁图，再回核旧[逐谱二](corpus/READING_002.md)、[行页专题](PAGE_FLOW_STUDY.md)及[p6综合应用](INTEGRATED_REVIEW.md)。本轮补整曲关系，不把原有Q／R、N／O及V／W的局部观察算成首次发现。实际顺序、原件哈希和阅读范围见[证据](link_medley_reading_evidence.json)。原PDF只读；本轮没有原生试排、工程改写或软件适配。
 
@@ -87,3 +98,5 @@ p9的局部括号变音继续保留旧[提示变音研究](ACCIDENTAL_CONTEXT.md
 Gould本轮实际复看印刷p484–487、558–561共8页，均为已有完整图文的复读，新增书页覆盖为0。官谱9页均复读，不改写历史146份／1135页／379近读页的旧批次。没有新增陌生skill迁移评测、用户审美选择、原生候选或软件局限结论。
 
 原件及参考图均未写入Git。实际装订与翻页方式、演奏手分配、持键／踏板细节、正式乐章界定和原生对象范围仍有未知；不据PDF补工程字段或宣称已经解决。本轮为只读整曲学习，后续是否重分页须用独立可编辑副本验证完整前后文与全曲代价。
+
+</details>

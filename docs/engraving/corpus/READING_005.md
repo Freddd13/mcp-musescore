@@ -1,4 +1,42 @@
-# 逐谱阅读五：摆动节奏、不同大小音头与高密度运行
+# Blue Bird、Blumenkranz、BOY、Brave Shine、Butter-Fly、Call of Silence
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** [A026](#a026) 的长弧包住十二个音，真正要均分一拍的只有中间六个。再看 [A027](#a027) 的小符头。要分清装饰和实际占拍的音，最好把另一只手也数一遍。
+
+<a id="a022"></a>
+## [A022　Blue Bird](../INTEGRATED_READING_BLACK_BLUE.md#a022)
+
+第 6 页把滑奏线和八度线分别追到末音。滑到哪个键、从哪个音恢复原音区是两件事，线尾错开反而容易读。
+
+<a id="a023"></a>
+## [A023　Blumenkranz](../INTEGRATED_READING_BOY_BLUMENKRANZ.md#a023)
+
+第 1 页从 without Pedal 到 A 段的 Pedal，手指的动作可能相似，声音要从分开转为连起来。把用踏板的提示留在真正开始的位置。
+
+<a id="a024"></a>
+## [A024　BOY](../INTEGRATED_READING_BOY_BLUMENKRANZ.md#a024)
+
+第 1 页速度旁的小谱例交代长短音怎么弹。先看等号两边各用了什么时值，再读正文。无需把纸上间距按演奏的长短比重新分配。
+
+<a id="a025"></a>
+## [A025　Brave Shine](../SKILL_TRANSFER_PAGES.md#a025)
+
+第 5 页上一句收尾后，J、K 可以在行中开始。翻页前另查反复和跳转后的实际去向，演奏者未必按装订顺序读下一页。
+
+<a id="a026"></a>
+## [A026　Butter-Fly](../INTEGRATED_READING_BUTTERFLY_SILENCE.md#a026)
+
+第 8 页的拱形用一条长弧连起来。开头两个普通十六分音符之后才是六连音，后面还有四个普通十六分音符。数字 6 对准中间那一组，弧线继续管整串。
+
+<a id="a027"></a>
+## [A027　Call of Silence](../INTEGRATED_READING_BUTTERFLY_SILENCE.md#a027)
+
+第 4 页 F 段的小音符也要按拍子数。先对照另一声部的进入点，给它们留出能看清分组的宽度。字号小也可能只是为了突出主旋律。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-18。A022–A027共38页全部作整页审视，近读13页。原谱只读，位置使用PDF页码；本批不是逐音校勘。图形事实、规范解释与工程未知项分开记录，详见[覆盖记录](reviews.json)。
 
@@ -91,3 +129,5 @@
 ## 本批的应用重点
 
 字形、书面语义、演奏解释和布局有联系，但不能互相代替。以后先指出具体阅读任务，再判断是否有间距、层次或状态问题；同曲同字体的候选验证由本线准备。用户不用先审规则表或安装工具。
+
+</details>

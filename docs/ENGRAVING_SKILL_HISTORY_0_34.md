@@ -1,4 +1,10 @@
-# 钢琴净书skill：使用、关联与更新
+# 早期安装与使用记录
+
+本页保存 0.34 及更早的工作记录。当前版本见[钢琴净书](engraving/README.md)，安装和检索见[使用说明](ENGRAVING_SKILL.md)。
+
+<!-- research-notes -->
+<details>
+<summary>展开当时的计划与说明（按当时的研究日期保存）</summary>
 
 当前可用研究版为**0.34.0／engraving-v0.34.0**，见[发布证据](engraving/release_0_34_0_evidence.json)与[进度](engraving/STATUS_AND_ROADMAP.md)。本版补实际谱线预算和完整原生整页案例；20个检索入口保持，知识库／skill更新没有新增MCP接口。下文安装和读取方式继续适用。
 
@@ -119,3 +125,5 @@ python <skill目录>/scripts/engraving_library.py --repo <mcp-musescore项目路
 创建格式使用系统skill-creator校验；路径定位测试覆盖源码目录、复制目录、关联目录、显式／环境位置优先级、错误位置和专题引用。它们只证明技能包与定位器的结构／行为，不证明审美判断正确。实际任务使用与已知边界记录在[SKILL_REVIEW](engraving/SKILL_REVIEW.md)，机器可复查结果在[skill_validation.json](engraving/skill_validation.json)。
 
 后续根据真实乐谱判断和用户反馈更新对应专题，不通过复制整本资料、追加无条件规则或改一组默认数值声称知识已经掌握。软件自动净书适配留到以后单独开展。
+
+</details>

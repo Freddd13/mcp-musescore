@@ -1,4 +1,12 @@
-# 《The Rumbling》与《unravel》：密集材料怎样保持可读
+# 《The Rumbling》和《unravel》数的是音还是时间
+
+先用普通音符和休止确认这一拍还剩多少时间，再核连音。遇到从上小节延下来的音，它占用时间，手却不用再弹一次。两手对齐尤其要分清这一点。
+
+[核对记录](integrated_reading_rumbling_unravel_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-22。完整复读A127四页、A138六页，近看对应再现、异分配合、震音、叠层和结束；完整复核Gould印刷p200–207／PDF p220–227。原PDF只读，图和教材均仅存私有缓存；[证据](integrated_reading_rumbling_unravel_evidence.json)区分可见事实、读法推导和未验证的宿主行为。这不是新增十页首次阅读，也未改写全目录的历史近读计数。
 
@@ -75,3 +83,5 @@ F上行时，持续和弦的头出现在局部8va之前，快层到高处才进�
 本轮没有该两首的原生工程，也没有同曲同字体的MuseScore替代排法，不能据出版PDF宣称引擎已输、某个参数就是原因，或现有MCP足够完成自动处理。后续可用原创同类情境检验混合连音休止、共同列与行宽；开发适配仍留待下一阶段。本轮未新增原生候选、播放／打印测试、个人审美选择或字体改动。
 
 2026-10-30：[unlasting／unravel最终问题回查](INTEGRATED_READING_UNLASTING_UNRAVEL_CLOSEOUT.md)补完整十二页70系统；保原分层、弧／渐弱词组及换号候选，新增部分5／12共梁的普通首尾边界，复核F混合组和共同书面时位。0新增深化／原生／适配，旧证据保持。
+
+</details>

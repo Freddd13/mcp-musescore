@@ -1,4 +1,12 @@
-# 滑音的端点、方向与线形：读者应辨认动作，软件也要保住含义
+# 两音之间一条斜线，要滑过去吗？
+
+看线两头落在什么音上，旁边有没有 gliss. 或琴键范围的说明。《Again》第 3 页的两条斜线用途不同。接手的虚线只指明旋律去了哪里，滑奏还要读出从哪个键滑向哪个键。
+
+[核对记录](glissando_reading_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-20，承接[跨谱表](CROSS_STAFF_STUDY.md)、[整谱语境](WHOLE_SCORE_REVIEW.md)及[颤音](TRILL_READING.md)。完整读图Gould印刷p140–146及p326／主PDF页码+20；p140、326为复看，p141–146补足此前文字定位。复看A105 p8、A047 p4、A010 p3和用户PDF p6，并在原工程的私有副本只换一条滑音的线形。[证据](glissando_reading_evidence.json)记录输入、八页核查、播放和交换格式的不同结论。原谱与图像不入Git，没有修改软件或字体。
 
@@ -116,3 +124,5 @@ Kaibutsu K第二行斜虚线引导低表中间旋律到上表，L前末拍叉头
 ## 2026-10-31：明确键集合、开放终点和普通快句
 
 [A005第十三章](MEDLEY_200_CH13.md)：E p150s5向上wave／crossendpoint未定义精确末音或键集；F p152s6明确blackkeys、向下开放终点，不补落键。G p154s4斜虚线是voiceguide、末行写出16是计量运动；按动作分别读，不统一画成gliss.或普通音阶。
+
+</details>

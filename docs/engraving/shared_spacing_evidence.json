@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-29",
+  "reference": "SHARED_SPACING.md",
+  "source": "自制 CC0 练习。上方一小节共梁，仅为观察间距。",
+  "native_executable_sha256": "7b4e6fbfdee1863a4801f018535fa6b2082500d9a2b851dc79579b9ace95aa25",
+  "previous_study": "beam_operations_evidence.json",
+  "spatium_mm": 1.57,
+  "svg_units_per_staff_space": 22.252,
+  "assets": {
+    "local-relayout-mixed-baseline.mscx": "433e0df711c6d5dd267e044d1c968c5e7719d14efd7ad53660f6166b752de67c",
+    "shared-spacing-adjusted-detail.png": "cfd0a81f939ca8e6ef479ad54fb67f54cae3f4b2214ec91fa900d13e3776e1b7",
+    "shared-spacing-adjusted.mscx": "2c2f33241cbe3ad1c8d9e97d062365b5ad03d520592b0f5fd9a84640d986ce0e",
+    "shared-spacing-adjusted.png": "74f750be1bc305ce8c314dc3814b17dbcd07e874c42d9af16343359008728c4d",
+    "shared-spacing-initial-detail.png": "9e9be8ed817357d7c87454c93e722e0375494dc352d976aa708e85d8c7b6c474",
+    "shared-spacing-initial.png": "dd491104f173c982e53d259a795772731dce35e76b01606d472fd3c5752848f9"
+  },
+  "comparison": {
+    "base": "原排法",
+    "first": "两手共同调间距。第二小节几乎不动，降号前更挤。保留原排法。",
+    "second": "进一步调匀。第二小节和行尾均移动，另记。",
+    "free": "只加宽四格。行尾多占约 6.65 毫米。",
+    "first-saved": "重新保存并导出第一种调整",
+    "checksave": "重新保存并导出第二种调整"
+  },
+  "measurement": "原生 SVG 中同一字形的原点。左起第七个下方和弦到后方最左降号的横向距离只取两版差值。绝对值不代表笔画间净空。第一种调整减少约 0.20 个谱间。",
+  "results": {
+    "base": {
+      "upper_gaps_sp": [
+        5.5126,
+        7.4448,
+        5.5126,
+        5.5127,
+        7.749,
+        5.5128,
+        7.6209
+      ],
+      "lower_gaps_sp": [
+        5.5126,
+        3.4454,
+        3.9994,
+        5.5126,
+        5.5127,
+        3.4451,
+        4.3039,
+        5.5128,
+        3.4451,
+        4.1758
+      ],
+      "ratio": 1.4057,
+      "first_top": 540.839,
+      "last_top": 1539.18,
+      "staff_end_svg": 2055.33,
+      "chord_to_flat_origins_sp": 1.71985,
+      "aligned_attacks": 8,
+      "midi_sha256": "d8acd71422d61736f692504146c2c35e5bdbf7f00b3bfc2658bf082e3d6b81d3",
+      "upper_second_measure_svg": [
+        1694.77,
+        1778.91,
+        1863.04,
+        1947.17
+      ],
+      "leading_space_after_written_chord_sp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "first": {
+      "upper_gaps_sp": [
+        5.5999,
+        7.2995,
+        5.5999,
+        5.6001,
+        7.6034,
+        5.5999,
+        7.4757
+      ],
+      "lower_gaps_sp": [
+        5.5999,
+        3.5,
+        3.7996,
+        5.5999,
+        5.6001,
+        3.4999,
+        4.1035,
+        5.5999,
+        3.4999,
+        3.9758
+      ],
+      "ratio": 1.3578,
+      "first_top": 540.839,
+      "last_top": 1537.25,
+      "staff_end_svg": 2055.34,
+      "chord_to_flat_origins_sp": 1.51986,
+      "aligned_attacks": 8,
+      "midi_sha256": "d8acd71422d61736f692504146c2c35e5bdbf7f00b3bfc2658bf082e3d6b81d3",
+      "upper_second_measure_svg": [
+        1694.79,
+        1778.92,
+        1863.05,
+        1947.18
+      ],
+      "leading_space_after_written_chord_sp": [
+        0,
+        0.2,
+        -1.5,
+        -0.2,
+        2.2,
+        1.2,
+        -1.5,
+        -0.2,
+        1.5,
+        -1.5,
+        -0.2
+      ]
+    },
+    "first-saved": {
+      "upper_gaps_sp": [
+        5.5999,
+        7.2995,
+        5.5999,
+        5.6001,
+        7.6034,
+        5.5999,
+        7.4757
+      ],
+      "lower_gaps_sp": [
+        5.5999,
+        3.5,
+        3.7996,
+        5.5999,
+        5.6001,
+        3.4999,
+        4.1035,
+        5.5999,
+        3.4999,
+        3.9758
+      ],
+      "ratio": 1.3578,
+      "first_top": 540.839,
+      "last_top": 1537.25,
+      "staff_end_svg": 2055.34,
+      "chord_to_flat_origins_sp": 1.51986,
+      "aligned_attacks": 8,
+      "midi_sha256": "d8acd71422d61736f692504146c2c35e5bdbf7f00b3bfc2658bf082e3d6b81d3",
+      "upper_second_measure_svg": [
+        1694.79,
+        1778.92,
+        1863.05,
+        1947.18
+      ]
+    },
+    "second": {
+      "upper_gaps_sp": [
+        5.7291,
+        7.3702,
+        5.7291,
+        5.729,
+        7.5247,
+        5.7289,
+        7.4865
+      ],
+      "lower_gaps_sp": [
+        5.7291,
+        3.5807,
+        3.7895,
+        5.7291,
+        5.729,
+        3.5808,
+        3.9439,
+        5.7289,
+        3.5808,
+        3.9057
+      ],
+      "ratio": 1.3135,
+      "first_top": 540.839,
+      "last_top": 1548.8,
+      "staff_end_svg": 2064.95,
+      "chord_to_flat_origins_sp": 1.35988,
+      "aligned_attacks": 8,
+      "midi_sha256": "d8acd71422d61736f692504146c2c35e5bdbf7f00b3bfc2658bf082e3d6b81d3",
+      "upper_second_measure_svg": [
+        1709.21,
+        1792.14,
+        1875.07,
+        1957.99
+      ],
+      "leading_space_after_written_chord_sp": [
+        0,
+        0.35,
+        -1.54,
+        -0.26,
+        2.39,
+        1.39,
+        -1.54,
+        -0.56,
+        1.69,
+        -1.54,
+        -0.38
+      ]
+    },
+    "checksave": {
+      "upper_gaps_sp": [
+        5.7291,
+        7.3702,
+        5.7291,
+        5.729,
+        7.5247,
+        5.7289,
+        7.4865
+      ],
+      "lower_gaps_sp": [
+        5.7291,
+        3.5807,
+        3.7895,
+        5.7291,
+        5.729,
+        3.5808,
+        3.9439,
+        5.7289,
+        3.5808,
+        3.9057
+      ],
+      "ratio": 1.3135,
+      "first_top": 540.839,
+      "last_top": 1548.8,
+      "staff_end_svg": 2064.95,
+      "chord_to_flat_origins_sp": 1.35988,
+      "aligned_attacks": 8,
+      "midi_sha256": "d8acd71422d61736f692504146c2c35e5bdbf7f00b3bfc2658bf082e3d6b81d3",
+      "upper_second_measure_svg": [
+        1709.21,
+        1792.14,
+        1875.07,
+        1957.99
+      ]
+    },
+    "free": {
+      "upper_gaps_sp": [
+        6.4337,
+        8.0421,
+        6.4334,
+        6.434,
+        8.3246,
+        6.4336,
+        8.1966
+      ],
+      "lower_gaps_sp": [
+        6.4337,
+        4.021,
+        4.021,
+        6.4334,
+        6.434,
+        4.0208,
+        4.3039,
+        6.4336,
+        4.0212,
+        4.1754
+      ],
+      "ratio": 1.294,
+      "first_top": 540.839,
+      "last_top": 1660.07,
+      "staff_end_svg": 2149.59,
+      "chord_to_flat_origins_sp": 1.71985,
+      "aligned_attacks": 8,
+      "midi_sha256": "d8acd71422d61736f692504146c2c35e5bdbf7f00b3bfc2658bf082e3d6b81d3",
+      "upper_second_measure_svg": [
+        1836.16,
+        1908.51,
+        1980.86,
+        2053.21
+      ],
+      "leading_space_after_written_chord_sp": [
+        0,
+        0.66,
+        0,
+        0,
+        2.7,
+        1.7,
+        0,
+        0,
+        2.0,
+        0,
+        0
+      ]
+    }
+  },
+  "render": "MuseScore 原生 PDF。pdftoppm 的页宽和裁切位置分别为 1984 (177,175,1250,380) 与 6950 (2590,1417,535,303)。每组两张使用相同设置。",
+  "verification": {
+    "first_svg_identical_after_reload_except_title": true,
+    "first_max_change_next_measure_sp": 0.000899,
+    "only_segment_leading_space_changed": true,
+    "complete_midi_equal": true
+  },
+  "notes": "前期试验中，直接把 Segment 写在目标和弦之前会挂到上一个对象。正式对照逐个核对它跟随的和弦。这里保留原版、三种改法和两次重开的数据。",
+  "user_adopted": false
+}

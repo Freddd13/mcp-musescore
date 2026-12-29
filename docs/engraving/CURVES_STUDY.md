@@ -1,4 +1,18 @@
-# 弧线为什么这样画：持续、分句、归属与续接
+# 弧线两端究竟连着什么
+
+先指认弧两端的音。同音延音线表示接着响，不重新弹，连奏弧说明哪些音连着弹，另有些作品用长弧提示留声。弧线一旦换行，下一行开头还要看得出这是上一行延下来的。奏法点在弧内还是弧外，也会影响读法。
+
+[同样的开头和结尾，两条弧都要留](SUSTAIN_AND_RESTS.md) · [跨表连奏弧的三张图](CROSS_STAFF_SLUR_ROUTING.md)
+
+![弧线两端究竟连着什么 · 自制谱例 1](fixtures/curves-unbroken.png)
+
+![弧线两端究竟连着什么 · 自制谱例 2](fixtures/curves-split.png)
+
+[核对记录](curves_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-24补[T05／Ashes六页](SKILL_TRANSFER_MARKINGS.md)：E逐音tie与下方动作slur分工，F部分保持不并成全和弦持续。手分配角括形与干／梁、G的干端tenuto分别认；看到线交叉先核对象和归属，不统一抬弧或删细线。
 
@@ -256,3 +270,5 @@ Gould p65/112要求结合跨行两侧看整条弧，不能每行独立重新选�
 ## 2026-10-31：结尾的接收与解决分开
 
 [Black／Blue](INTEGRATED_READING_BLACK_BLUE.md)：Blue最后上行借到上表末8，三小音引入全音终止，低音接收和上部解决各读；Black两表quarter接whole且无最后fermata。不能按结尾统一tie／等待模板。
+
+</details>

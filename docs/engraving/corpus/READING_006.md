@@ -1,4 +1,42 @@
-# 逐谱阅读六：从连续脉冲到有作用域的例外
+# Catch the Moment、Change the World、COLORS、Connect、crossing field、Cry Baby
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** [A031](#a031) 的两种力度同时出现，[A033](#a033) 的两组长短提示先后出现。把前者排齐时要分清声部，后者要守住改变弹法的那个音。
+
+<a id="a028"></a>
+## [A028　Catch the Moment](../INTEGRATED_READING_CATCH_CHANGE.md#a028)
+
+第 4 页 G 段，先顺着连续八分音符找拍子，再找下方旋律何时重新起音。长音经过的地方保留它自己的符干，避免读成一连串重复音。
+
+<a id="a029"></a>
+## [A029　Change the World](../INTEGRATED_READING_CATCH_CHANGE.md#a029)
+
+第 4 页 J 的长串快音可用一段平顺的梁交代大方向。逐个追随音高转折会使梁忽上忽下，也会让读者误以为每次转折都要重新分组。
+
+<a id="a030"></a>
+## [A030　COLORS](../INTEGRATED_READING_COLORS_CROSSING.md#a030)
+
+第 1 页两音震音随后换成逐音写出。前面两个符头合起来交代一段交替动作。换到逐音写法时要给实际变化留位，别照符头数推算前后时长。
+
+<a id="a031"></a>
+## [A031　Connect](../INTEGRATED_READING_CONNECT.md#a031)
+
+第 4 页第 3 行同时有 pp 和 mp。让记号各自贴近要弹的声部，才能看出同一拍谁突出、谁退后。把它们合成一个力度会丢掉主次。
+
+<a id="a032"></a>
+## [A032　crossing field](../INTEGRATED_READING_COLORS_CROSSING.md#a032)
+
+第 7 页开头短暂换成 3/4，随后回到四拍。让换回的记号清楚可见，读者才能从收束的三拍顺利回到原来的步子。
+
+<a id="a033"></a>
+## [A033　Cry Baby](../INTEGRATED_READING_CRY_DAISY.md#a033)
+
+第 1 页 A 前和第 3 页 H 前都出现节奏示意。后一次提示改变了前面的弹法，值得重写一次。只检查速度数字会错过这层变化。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-18。A028–A033共40页全页审视，12页近读。所有位置为PDF页码；未逐音校勘，未获得出版工程，不推断软件voice编号或实际人工操作。
 
@@ -79,3 +117,5 @@
 ## 本批可迁移判断
 
 先确认对象和角色，再谈几何：新起音与tie接收、写出运行与震音、音符与状态标记、同谱表多层与手分配，都可能看起来相似却有不同的空间需求。本批进一步支持共同时间列与分层诊断；没有新增“官谱都等距”的结论，也没有证明某一具体MuseScore版面缺陷。
+
+</details>

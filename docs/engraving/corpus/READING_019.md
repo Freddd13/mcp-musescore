@@ -1,4 +1,42 @@
-# 逐谱阅读十九：旗尾、震音与节奏状态
+# Sadness and Sorrow、逆梦、Sayonara Memories、Secret Base、Shinzou wo Sasageyo!、Shirushi
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** 沿 [A107](#a107) 的跨表梁看哪里换位置，再顺 [A109](#a109) 的短八度线看哪里回到原音区。手移了位置和谱面要求移高八度，得各看一个提示。
+
+<a id="a106"></a>
+## [A106　Sadness and Sorrow](../INTEGRATED_READING_SADNESS.md#a106)
+
+第 8 页 P、Q 后面还有尾声。看到强和弦别急着收紧右边的空间，先看后面哪一层还要继续、读者要等几拍再进来。
+
+<a id="a107"></a>
+## [A107　逆梦](../INTEGRATED_READING_SAKAYUME_SAYONARA.md#a107)
+
+第 2 页 B 段的六连音，前三个在下谱表，后三个在上谱表。到第 7 页 M 段，12/8 里的六个普通十六分音符刚好填满一个大拍。两处都看见六个音，只有前一处要标六连音。
+
+<a id="a108"></a>
+## [A108　Sayonara Memories](../INTEGRATED_READING_SAKAYUME_SAYONARA.md#a108)
+
+第 5 页 H 到 I，伴奏也会出现在高处。先沿旋律自己的符干找下一个长音，再确定力度靠近哪一层。最高的一串未必需要弹得最响。
+
+<a id="a109"></a>
+## [A109　Secret Base](../INTEGRATED_READING_SECRET_BASE.md#a109)
+
+第 6 页 H 的短八度线中间有恢复原音区的地方。逐次保留线尾，别为了少写几个 8 就连成一条。后面的斜虚线还另有引导作用。
+
+<a id="a110"></a>
+## [A110　Shinzou wo Sasageyo!](../INTEGRATED_READING_SHINZOU_SHIRUSHI.md#a110)
+
+第 10 页最后几组从七份、七份改为六份、五份。前面形成惯性，后两个数字尤其要贴准各自的组，免得读者照前面的分法一直弹下去。
+
+<a id="a111"></a>
+## [A111　Shirushi](../INTEGRATED_READING_SHINZOU_SHIRUSHI.md#a111)
+
+第 5 页 K 到 L，短音组与长句交替。让主梁交代拍子，短弧交代手上的小动作，较长的弧保留整句走向。三者无需一起断。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-19。A106–A111共46页全页审视，14页近读；PDF页码，原件只读。以下区分可见排法和阅读解释，未核演奏或软件内部对象。
 
@@ -65,3 +103,5 @@
 2026-10-30：[Sakayume／Sayonara十七页整曲回查](../INTEGRATED_READING_SAKAYUME_SAYONARA.md)补A107全8页47系统及A108全9页53系统；M普通16／跨表6成员、部分3、独立入口、同页attacca、共同marcato断口和最后延长休止均补查。A107的M／N等式单位事实保留，新旧方向待核；A108角色切换先于I，不把H／I概述当唯一边界。原生编码、全曲音高／播放、实曲候选与打印未核；历史首轮数不增。
 
 2026-10-30：[Shinzou／Shirushi十五页整曲回查](../INTEGRATED_READING_SHINZOU_SHIRUSHI.md)补A110全10页57系统、A111全5页29系统。**纠正A111 K的旧“长十六分”：实际为三梁普通三十二分，首小节32音。** A110末7／7／6／5双梁16各1q，低部六次四分三连合28共同列；M十五头为初8＋十四16。A111的8:6前八32与组外最后16、10含休止、15跨表共头、部分3及末双附点／两32已核；a tempoq2与mpq2.5分开。D.S.／Coda及两套反复起点补路线，不称原工程播放已校对；原生编码、全音高、实曲候选和打印仍未核。历史首轮计数不增。
+
+</details>

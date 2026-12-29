@@ -1,4 +1,22 @@
-# 独立净书复现谱例
+# 可以自己打开比较的钢琴谱例
+
+先打开图，比一比两手是否容易合上、弧线指到哪里、哪里开始换一种节奏。要试别的排法，再从下面展开的清单取同名 MSCX，另存一份再改。这里也收了故意排错的版本，用来看错误会怎样发生。
+
+| 看什么 | 从哪张图开始 | 读谱时注意 |
+| --- | --- | --- |
+| 两手同时落键 | [默认和局部重排](local-relayout-comparison.png) | 第二个八分音符正下方是谁 |
+| 两手一起挪 | [整行和放大的降号](../SHARED_SPACING.md) | 上面匀了一点，下面哪里变窄了 |
+| 弧尾指向谁 | [同一条跨表弧的三种画法](cross-slur-routing-comparison.png) | 最后一颗低音离弧尾多远 |
+| 低音该不该重弹 | [跨表琶音三版](../V1_TRIAL.md) | 最低的音是从上一小节留下来的 |
+| 哪几个音算五连音 | [共梁时的短括号](partial-tuplet-brackets-comparison.png) | 第一个普通音有没有被圈进去 |
+| 从休止开始数 | [六连音的首尾](tuplet-rest-scope-comparison.png) | 休止占两份，后面的普通音另起一组 |
+| 从哪一拍换行 | [完整小节和拆行](split-bar-native-comparison.png) | 下行第一拍是否仍在同一小节里 |
+
+图里的间距和字号只适用于各自的谱例。版权与使用范围以每组说明为准。
+
+<!-- research-notes -->
+<details>
+<summary>展开全部自制谱例、源文件和试验条件（按当时的研究日期保存）</summary>
 
 ## 半小节续行与MIDI拍号
 
@@ -388,3 +406,5 @@ MuseScore3Evo.exe -s -m -c <已有独立配置目录> -r 180 -o <新目录>/widt
 - [原生同框图](dynamic-text-continuation-comparison.png)：180dpi原生PDF、全部两行，同物理比例；90mm版未拉宽，标签在音乐外，无参考谱图片。
 
 [判断](../LONG_DYNAMIC_TEXT_STUDY.md)及[证据](../long_dynamic_text_evidence.json)：15次CLI含2次错误大小写输入探针及13次有效比较／保存重载；72条独立音符配方及四份完整MIDI保持。重载54字符／92线最大坐标差约0.000016pt，144dpi有191像素最大RGB差1，不称逐像素相同。无官谱转录／替代、MusicXML导回、打印或用户采用。
+
+</details>

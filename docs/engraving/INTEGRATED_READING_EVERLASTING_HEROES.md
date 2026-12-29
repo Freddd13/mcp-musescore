@@ -1,4 +1,20 @@
-# Everlasting／Reluctant Heroes：先保护阅读任务，再评价疏密
+# 《The Everlasting Guilty Crown》与《The Reluctant Heroes》
+
+<a id="a125"></a>
+## A125　The Everlasting Guilty Crown
+
+第 3 页 E 的长弧跨越两行谱表，上方全音符还在保持，中声部已经移动。到了 F，3 和 5 只管局部快音，别拿长弧的长度给数字定范围。
+
+<a id="a126"></a>
+## A126　The Reluctant Heroes
+
+第 4 页 G 前的引入已经要高八度。把 8 提前放到那一音，留住下干旋律的延音线。若只从段号开始画，最先几个音就会读错。
+
+[按曲名查谱](corpus/INDEX.md) · [原页与核对记录](everlasting_heroes_closeout_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>展开逐页笔记和谱例细节（按当时的研究日期保存）</summary>
 
 2026-10-30，单代理完成A125九页53系统、A126六页35系统的整曲问题回查；15张完整页复用，另看48张完整系统细图、6张定向放大及15张既有Gould页。合84个实际视图，30复用、54新图。[证据](everlasting_heroes_closeout_evidence.json)记录来源、范围与核算。两首原PDF只读，未改用户工程、字体或软件。
 
@@ -62,3 +78,5 @@ Everlasting p7先有rit.、延长接收、a tempo、震音及poco riten.，随�
 ## 当前应用与下一步
 
 当前可直接用的判断是：保稳定活动和必要加线空间；完整梁下的数字保简洁，非标准比例先核；分清跨表顺序、共头与手；保持与重新奏出分别保护；按真正入口核力度、速度、八度和等待。知识已接入相关专题与skill，覆盖增加2份后累计114/146，余32份；Gould15页为复读，696/696及外部资料15/25保持。用户组合仍0/1、准备2/4，本阶段不做软件适配。
+
+</details>

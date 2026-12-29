@@ -1,4 +1,22 @@
-# Rumbling／Aether：拍组、装饰展开与保持各用自己的线索
+# 《The Rumbling》与《The Song of Aether》
+
+<a id="a127"></a>
+## A127　The Rumbling
+
+第 1 页 A 段，上干短音、下干切分和更低的细分同时出现。先跟着各自的梁数拍。六个八分音符究竟怎样分，要看拍号和重音放在哪里。
+
+<a id="a128"></a>
+## A128　The Song of Aether
+
+第 1 页第 31 小节，D 的还原号取消调号里的升号，必须保留。第 33 小节 E 的还原号提醒前一小节临时变音已经失效。两处都先留着，后者才有讨论省写的余地。
+
+[查看两个还原号的区别](AETHER_NATIVE_RECONSTRUCTION.md)
+
+[按曲名查谱](corpus/INDEX.md) · [原页与核对记录](rumbling_aether_closeout_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>展开逐页笔记和谱例细节（按当时的研究日期保存）</summary>
 
 2026-10-30，单代理回查A127四页24系统、A128两页12系统；六张完整页、36张完整系统细图、九张定向／扩大上下文图及16张Gould完整页均实际查看。共67视图，19复用、48新图；[证据](rumbling_aether_closeout_evidence.json)保来源、范围和核算。A127已有固定深化及[与unravel的整读](INTEGRATED_READING_RUMBLING_UNRAVEL.md)，此次补细分、范围和终止勘误，不增加首次阅读／固定深化成绩。
 
@@ -61,3 +79,5 @@ Aether m54的升号外围有圆圈；本PDF两页均无批注对象，该圈已�
 ## 当前应用和下一步
 
 本批已形成可用判断：保拍组和句子各自的层次；部分梁只澄清实际连音范围；装饰展开保低音连续性；同表八度按完整端点看；稳定间距可保，重复宽格仍可比较；末尾休止核真实时值与等待。相关专题和skill入口同步，累计整曲问题回查116/146，余30份；Gould16页为复读，覆盖696/696与资料15/25保持，用户组合0/1／准备2/4保持。软件适配继续留后。
+
+</details>

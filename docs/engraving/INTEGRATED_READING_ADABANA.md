@@ -1,4 +1,15 @@
-# Adabana Necromancy：音区状态、持音留白与整曲行页
+# 《Adabana Necromancy》
+
+<a id="a009"></a>
+## A009　Adabana Necromancy
+
+第 3 页 F 段起的八度线一直用到第 4 页。翻过去时先看新行有没有提示，再找恢复原音区的第一个音。漏掉其中一个，整串都容易弹错八度。
+
+[按曲名查谱](corpus/INDEX.md) · [原页与核对记录](adabana_reading_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>展开逐页笔记和谱例细节（按当时的研究日期保存）</summary>
 
 2026-10-23。A009《Adabana Necromancy — Zombie Land Saga — Opening Theme》全曲复读，实际查看 **7/7 张完整原页图、9 张必要局部图**，再核既有专题。旧批次近读p3–4，后续p1–2已有音区定向阅读；本轮不是新增7页首次阅读，也不是逐音校对。来源、图哈希和范围见[证据](adabana_reading_evidence.json)。原件未改，无原生替代版、试听、打印或用户审美选择。
 
@@ -112,3 +123,5 @@ Gould p559–562要求围绕真实可用时间组织对开，允许为了演奏�
 - 本轮实际复看Gould印刷p29–31、324–325、489–490、559–562，共11个**旧已读页**；没有新增教材页或章首页／目录计数。书名与版本沿用主书2011版记录，PDF页序为印刷页＋20。
 - 依据为[旧逐谱记录](corpus/READING_002.md)、[行页](PAGE_FLOW_STUDY.md)、[八度](OCTAVE_READING.md)、[持续](SUSTAIN_AND_RESTS.md)、[空间层级](PAGE_HIERARCHY.md)及上述实际页图。没有取得此曲的原始可编辑工程，不能核内部声部、隐藏状态、播放或作者操作。
 - 局部时值核查集中在拆行和持音情境；未完成全曲的逐音总量校勘，故不发布推算的全曲音符／小节总数。物理几何只描述这个PDF；终稿适用性仍须在拟采用时按实际尺寸和演奏条件验。
+
+</details>

@@ -1,4 +1,16 @@
-# 均干怎样兼顾独立旋律：共同起音、行宽和二度和弦
+# 符干排匀时，旁边的旋律怎么办
+
+这份短谱可以让共同落键的音一起移动，旋律仍然对得上。二度和弦有一个符头必须横向让位，不能把它单独当作慢了半步。看完整和弦再判断。
+
+![符干排匀时，旁边的旋律怎么办 · 自制谱例 1](fixtures/stem-optical-layered-comparison.png)
+
+![符干排匀时，旁边的旋律怎么办 · 自制谱例 2](fixtures/stem-optical-contexts-comparison.png)
+
+[核对记录](stem_optical_contexts_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-11-02，0.27之后工作分支补充。**本组短谱可以同时获得稳定干距和正确对齐，条件是连同其它层的共同起音一起调整。** 只移动跨表音组的版本拒绝；它的梁看着整齐，却把三处同步旋律排开了。七个条件已完成7/7、三个情境3/3、一个候选保存重载1/1。
 
@@ -63,3 +75,5 @@ F默认干距比2.01386，G复用相同联合偏移后1.00005；独立层共同�
 - 冻结运行时1936文件保持；原用户PDF／MSCZ、Gould和前篇两官谱指纹沿既有记录复核。没有原件副本、运行时副本或删除，也没有打印、试听及实曲采用成绩。
 
 七份原创输入均在[样例目录](fixtures/README.md)：`stem-optical-layered-base/group/joint.mscx`、`stem-optical-wide-base/joint.mscx`、`stem-optical-dense-base/joint.mscx`。B作为失败诊断保留。两张图可直接比较，[证据](stem_optical_contexts_evidence.json)记录配方、实际宿主、调用与坐标。固定0.27标签保留；工作分支知识库／skill即可使用本补充，无须改MCP配置。
+
+</details>

@@ -1,5 +1,11 @@
 # 个人开发更新日志
 
+## 2026-12-29 · 钢琴净书 1.1.0
+
+[按问题看谱](docs/engraving/README.md)，也可以[直接查曲名](docs/engraving/corpus/INDEX.md)。改写全部逐谱提示、专题、规则和技能说明。常规检索优先给出读谱判断，`--notes` 可查旧版研究。补查第 97 小节的渐强、选择性延音踏板和三份参考谱。完整研究版按当前进度文件报告版本，兼容旧版资料。随包简版独立更新。
+
+新增[两手同时调整间距的实测和谱图](docs/engraving/SHARED_SPACING.md)。本机对照目录可按曲名、编号和读谱问题查找，自动跳到文中所说的页码。[重建目录和导出纯文字版](docs/ENGRAVING_SKILL.md)。
+
 ## 2026-12-12 · MCP 2.7.6
 
 随包的 piano-engraving 和 piano-midi-expression 各带一份可离线阅读的案例。打开“视图 → AI 连接”，点“配置 Codex”或“更新连接”，再在 Codex 中重新连接 MuseScore。配置时校验两份文件，在当前用户的 .agents/skills 下为缺少的技能创建独立副本。原有个人技能优先保留。配置文件备份留在 Codex 用户目录。检查连接时读取 portableGuide、edition 和 packageError 可区分随包资料、已安装的个人技能及缺件。源码版仍可沿用完整研究库。

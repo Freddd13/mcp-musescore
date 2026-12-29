@@ -1,4 +1,42 @@
-# 逐谱阅读十八：复杂细分与稳定参照
+# One more time, One more chance、only my railgun、Owari no Sekai Kara、Pierce the Heavens、Resonance、Rising Hope
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** [A100](#a100) 的八度线只照顾一个高点，[A102](#a102) 的长小节却写到下一行。线长和一行的宽窄都有具体理由，先看后面的音还沿不沿用前面的读法。
+
+<a id="a100"></a>
+## [A100　One more time, One more chance](../INTEGRATED_READING_KISS_CHANCE.md#a100)
+
+第 5 页有一条八度线只管一个高点。让线尾紧跟那个音，后面回落的音才会自然读回原来音区。这样短的一条线也有用。
+
+<a id="a101"></a>
+## [A101　only my railgun](../INTEGRATED_READING_RAILGUN_PIERCE.md#a101)
+
+第 8 页 O 段，下方伴奏的步子很稳。让它保持容易跟读的间隔，上方和弦按各自的升降号和厚度留地方。和弦宽度仍可以有变化。
+
+<a id="a102"></a>
+## [A102　Owari no Sekai Kara](../INTEGRATED_READING_OWARI.md#a102)
+
+第 8 页有两处小节在行末拆开，第二处靠近 fp。换行后先把剩下的拍数接上。检查分行时若只看第一处，会漏掉后面那个强后即弱的入口。
+
+<a id="a103"></a>
+## [A103　Pierce the Heavens](../INTEGRATED_READING_RAILGUN_PIERCE.md#a103)
+
+第 2 页 B 到 C，长音还没结束，旁边已经有好几组短音过去。保留两者各自的连接，让人能一面留住旧音，一面读下一组。
+
+<a id="a104"></a>
+## [A104　Resonance](../INTEGRATED_READING_RESONANCE_RISING.md#a104)
+
+第 3 页 E 到 F，切分音从拍前延过来，下方伴奏仍然按拍走。对齐拍上的伴奏，留住旋律的延音线，别把延过来的音当作新的重音。
+
+<a id="a105"></a>
+## [A105　Rising Hope](../INTEGRATED_READING_RESONANCE_RISING.md#a105)
+
+第 6 页 K 和 L 有相似的主题，下面的伴奏换了弹法。照顾旋律的辨识度，同时按伴奏里最细的动作重新留空，两个段落可以用不同的小节宽度。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-19。A100–A105共40页全页审视，14页近读；页码为PDF。原件只读，未新增改善候选。各例的理由是阅读解释，不声称作者有同样的工作过程。
 
@@ -63,3 +101,5 @@
 2026-10-29：[Railgun／Pierce十二页回查](../INTEGRATED_READING_RAILGUN_PIERCE.md)补A101全8页47系统与A103全4页23系统，核活动／前缀、部分跨表六连、三小前置音、震音时段及局部速度／段落入口；首次覆盖和历史近读不增。完整音高、原生字段、实曲候选及打印／用户选择仍待核。
 
 2026-10-29：[Resonance／Rising十五页整曲回查](../INTEGRATED_READING_RESONANCE_RISING.md)补A104全7页40系统、A105全8页47系统；稳定活动、部分7:6／3与独立5、震音时段、六系统8va和末弧核。Rising L实际有14个16＋8及13个16＋附点8，不能将全页列一律作同值；原件／历史首次覆盖不增。原生编码、完整音高／播放、实曲候选及打印／用户选择继续。
+
+</details>

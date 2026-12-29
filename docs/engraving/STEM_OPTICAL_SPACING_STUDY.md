@@ -1,4 +1,14 @@
-# 跨表间距：眼睛沿符头，还是沿符干读
+# 跨表的音看着一远一近，先看符干
+
+符干换方向时，符头从左侧换到右侧。用眼睛顺着共同连梁扫过去，若符干与梁的交点排得稳，手上顺序也清楚，就保留这种交替距离。硬排齐符头反倒会让梁下的符干挤成对。
+
+![跨表的音看着一远一近，先看符干 · 自制谱例 1](fixtures/stem-optical-comparison.png)
+
+[核对记录](stem_optical_spacing_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-11-02，0.27之后工作分支补充。**本例倾向按符干轴线分配：同值音符的头可以有交替距离，共同梁下的干却应让人稳定跟读。** MuseScore本机默认把头排匀，干距近乎一宽一窄；手调比较改善了这一点，Local relayout没有改变结果。这个结论限定在本次单线跨表构型。后续[三情境七条件](STEM_OPTICAL_CONTEXTS.md)已加入独立旋律、100mm及二度／变音，明确只动音组的错位与联合校正的条件。
 
@@ -60,3 +70,5 @@ B重载后最大头／干坐标差0.01 SVG单位，约0.00045sp，不能称SVG�
 三份原创输入：[默认](fixtures/stem-optical-baseline.mscx)、[均干局部比较](fixtures/stem-optical-even.mscx)、[Local relayout诊断](fixtures/stem-optical-local.mscx)。[证据](stem_optical_spacing_evidence.json)保留真实调用、配方、坐标及适用范围。字体作为固定输入，未制作或替换字体。
 
 本批固定资料仍16/25，余九项。R10新合作署名仅补来源线索，未取得新谱面或具体人工改法，不增加完成数。固定0.27标签保持；工作分支的知识库与skill可立即检索本例，[进度与后续计划](STATUS_AND_ROADMAP.md)同步维护。
+
+</details>

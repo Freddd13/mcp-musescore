@@ -1,4 +1,18 @@
-# 钢琴织体：简洁何时帮助阅读，何时隐去必要的信息
+# 旋律在下面，眼睛怎样追得住
+
+先把上方伴奏暂时遮住，沿旋律找每次换音和停顿。再看两层合起来，旋律的符干、休止和弧线是否还能连着读。左手也能弹上干的音，具体换手看 r.h.、l.h. 和前后动作。
+
+[旋律写在下方的例子](INTEGRATED_READING_IMAGINATION_POOL.md#a063) · [跨表接手](SUGAR_HANDOVER_REVIEW.md)
+
+![旋律在下面，眼睛怎样追得住 · 自制谱例 1](fixtures/voices-rests-shown.png)
+
+![旋律在下面，眼睛怎样追得住 · 自制谱例 2](fixtures/voices-rests-hidden.png)
+
+[核对记录](piano_texture_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 新增[两类分层续核](LAYERED_COMPOUND_READING.md)：Again I末低音为附点四分到q1.5，内线q1已换表；群青m9有书面时值重叠。共头某层休止不要求提前结束同音另一层，虚线也不规定串行voice；附加旋律提示按Gould311与独立节奏分读。
 
@@ -408,3 +422,5 @@ A068 H先fp快型，中层附点二分后最后一拍mf，低表长和弦独立�
 ## 2026-10-31：跨表角色、持续与动作各留提示
 
 [A005第十三章](MEDLEY_200_CH13.md)：C r.h.只选下表十一连前四头，A／C共同梁先核干侧。E内层迟入休止与长值分判，F高休止不表示全表静默。G末十六普通16跨表，再到局部r.h.低whole／延长；保终止用手与声部引导，不按staff容器或全休止删除运动。
+
+</details>

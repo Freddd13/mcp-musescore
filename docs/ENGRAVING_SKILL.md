@@ -1,58 +1,55 @@
-# 钢琴净书1.0：使用、安装与更新
+# 用钢琴净书技能看自己的谱
 
-当前首版：**1.0.0／engraving-v1.0.0**。包含已有知识库、20个专题入口、案例与原创正反例；可分析PDF／MuseScore工程，提出有依据的保留、改进建议或原生副本候选。软件自动净书适配待试用认可后开展。[能力与差距](engraving/STATUS_AND_ROADMAP.md) · [固定清单](engraving/release_1_0_0_evidence.json) · [示范](engraving/V1_TRIAL.md)。
+附上 PDF 或 MSCZ，在 Codex 里写一句你想解决的问题。已关联本项目的电脑直接使用 `$piano-engraving`。先看谱和读谱建议，无需启动 MuseScore。
 
-## 怎样使用
+> 用 $piano-engraving 看第 49 到 52 小节。左手八分音符忽紧忽松，哪一处值得调？把两手放在一起解释，原件别动。
 
-本机安装后，在下一回合选择“钢琴净书”或写`$piano-engraving`，附PDF／MSCZ完整路径和任务范围。可以先用这句：
+> 用 $piano-engraving 看这一页。挑最容易弹错的一处和最值得保留的一处，告诉我为什么。
+
+需要看图时可以接着说“在副本上试一次，给我同一行的前后图。改了分组或记法的地方另外列出来”。想用正在编辑的选区，见 [MuseScore 里的雕版操作](engraving/IMPLEMENTATION.md)。
+
+## 先看一个现成例子
+
+[三张琶音图](engraving/V1_TRIAL.md)的旋律和字体相同。选第二张的理由很简单，降号看清了，原来已经按住的低音也不会被误认成要再弹一次。
+
+还可以[按曲名查 146 份谱](engraving/corpus/INDEX.md)，或从[两手对齐、连梁、力度、分行等问题](engraving/README.md)进入。正文是目前的判断，末尾保留当时的详细研究记录。
+
+## 一边看谱一边查
+
+在这台电脑上打开项目里的 `tmp/engraving/corpus/index.html`，输入曲名、编号或“换手”“跨小节”这样的关键词。选中曲目，右边就显示对应的原谱页。点谱面看大图，点“打开原 PDF”从当前页继续。也可以直接打开离线包里的 `reading.html` 查文字。
+
+试试搜 A080，展开“对照着读”，点《Kuchizuke Diamond》。两处都把梁连过了小节线，看看各自到了新小节要不要立即弹一个新音。串烧可以在同一份谱里比较第 27 页和第 64 页的尾声。
+
+改过笔记后，可在项目根目录用 Python 3.10 或更高版本重建目录。第一条命令复用原有的本机谱图，同时更新曲名索引。第二条只生成文字版，文件中不含本机路径和谱图。
 
 ```text
-使用 $piano-engraving 只读审查这份钢琴谱：<完整路径>。
-先看完整曲谱，找最影响跟读、间距或声部归属的3–5处。
-先给保留／改进判断，再解释为什么、可行改法与代价；不要修改原件。
+python tools/engraving/build_catalog.py
+python tools/engraving/build_catalog.py --portable output/engraving/v1.1.0/reading.html
 ```
-
-试已有谱时可提供`C:\Users\Fred\OneDrive - yunzd\arr\如果有来生\如果有来生_arr_by_kumo.pdf`，并提醒参考同目录的`如果有来生-release5.mscz`。想测新情境可换另一首完整谱。
-
-未安装也能直接写：
-
-```text
-读取 E:\programming\funcodes\mcp-musescore\skills\piano-engraving\SKILL.md，按它只读审查我提供的钢琴谱。
-```
-
-需要候选时再要求“在独立副本给少量MuseScore原生对照，保音乐并说明整行连带”；只读分析不要求先连MCP或启动MuseScore。发布包不含你的原谱、教材原图、字体或运行时。
-
-## 本地发现与维护方式
-
-本项目提供一次关联安装脚本，在用户`~/.agents/skills/piano-engraving`建立指向当前项目的目录联接，不复制知识库、不改MCP配置。目标已正确关联则返回成功；其它同名目录存在时停止，保留全部原内容。
-
-```powershell
-pwsh -NoProfile -File E:\programming\funcodes\mcp-musescore\tools\engraving\install_skill.ps1
-```
-
-也可解压首版包后执行其中的同一路径脚本，知识库和skill保留同一包结构。Codex官方支持本地`.agents/skills`发现与符号链接目录，见[Build skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)。安装后下一回合读取；若技能列表仍未刷新，再重开会话／应用。
-
-其它系统可以将`skills/piano-engraving`符号链接到用户`.agents/skills`，或复制整个skill目录并向定位器提供知识库所在包的`--repo`路径。
 
 ## 按具体问题定位来源
 
+在项目根目录用 Python 3.10 或更新版本运行。检索只用本机文件。
+
 ```text
-python skills/piano-engraving/scripts/engraving_library.py --topic spacing --query "共同起音 变音" --limit 5
-python skills/piano-engraving/scripts/engraving_library.py --topic piano --query "S.P. A八度" --limit 3
+python skills/piano-engraving/scripts/engraving_library.py --topic spacing --query "左手 八分音符" --limit 3
+python skills/piano-engraving/scripts/engraving_library.py --topic cases --query "Kura Kura"
+python skills/piano-engraving/scripts/engraving_library.py --topic piano --query "第97小节 渐强"
+python skills/piano-engraving/scripts/engraving_library.py --topic spacing --query "共同Segment" --notes
 ```
 
-脚本使用Python3.10+标准库，无网络／索引缓存，返回匹配文件、标题、行号与简短原文。命中后继续读上下文；排序不代表规范或审美优先级。可用`--list-topics`列20入口，省略`--query`取完整专题清单。复制安装或异地运行用`--repo <知识库包路径>`明确指定；错误位置会报错，不悄悄用另一份库。
+`--list-topics` 列出 20 个专题。省略 `--query` 可看这个专题的全部文件。通常先看返回的标题、摘录和行号。要查早期测量、失败版本或旧术语时，加 `--notes` 一起搜索原始笔记。
 
-## 以后更新需要重装吗
+## 本地发现与维护方式
 
-关联安装只需更新项目的同一分支，skill和知识库一起更新，通常无需重装。项目搬家时再调整关联；脚本遇到旧关联会停止，不自动删除。复制安装需要同步skill与知识库所在版本。
+本机完整研究版用目录联接，指向项目下的 `skills/piano-engraving`。项目更新后打开新会话即可。第一次关联时，在项目根目录运行以下命令。
 
-只更新净书知识／skill无需重配MCP。MCP、宿主插件或启动路径本身变更时，按那些组件单独更新。
+```powershell
+pwsh -NoProfile -File tools/engraving/install_skill.ps1
+```
 
-## 怎样看效果
+如果已有同名个人目录，脚本会保留它。也可直接告诉 Codex“读取本项目的 `skills/piano-engraving/SKILL.md`，按它审谱”。单独复制技能时，把 `--repo` 指向含 `docs/engraving` 的完整项目或解压目录，也可设置 `MCP_MUSESCORE_DIR`。
 
-主要看它是否发现真正有价值的问题，能否解释为什么、保住合理排法，以及候选是否更易读。可以直接指出“这处不用改”“方向喜欢原来那样”“这里仍挤”或提供反例；不需要逐项审规则。实际打印／试奏在准备采用时检查。
+MuseScore 随包的离线简版和这里的完整知识库分开更新。库里保留文字、原始测量和自制例子。官谱、教材原图、用户工程、字体和运行程序留在原处。
 
-外部资料16/25，余9项已按用户要求暂缓；未知音乐含义与技术缺口见[迭代清单](engraving/ITERATION_BACKLOG.md)。已核知识现在即可使用，不把未读内容写成结论。格式／检索／打包检查也不证明个人审美已完全掌握。
-
-逐轮安装／更新历史保存在[0.34历史说明](ENGRAVING_SKILL_HISTORY_0_34.md)，研究版旧标签保持。
+[1.1.0 版本记录](ENGRAVING_RELEASES.md) · [早期安装说明](ENGRAVING_SKILL_HISTORY_0_34.md)

@@ -1,4 +1,22 @@
-# STYX HELIX／Sugar Song：符干轴、真实拍点与连音范围
+# 《STYX HELIX》与《Sugar Song and Bitter Step》
+
+<a id="a119"></a>
+## A119　STYX HELIX
+
+第 3 页 D 段，上干是旋律，下干是快速背景。沿各自符干追踪，换表时也保住次序。末页的斜虚线指向接手位置，八度线另管音区。
+
+<a id="a120"></a>
+## A120　Sugar Song and Bitter Step
+
+第 7 页一长组标 21，时间横跨整小节。读者需要认出组的首尾，中间每一拍却未必都碰上一个新音。别硬把最近的符头推到拍上。
+
+[检查两手交接](SUGAR_HANDOVER_REVIEW.md)
+
+[按曲名查谱](corpus/INDEX.md) · [原页与核对记录](styx_sugar_closeout_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>展开逐页笔记和谱例细节（按当时的研究日期保存）</summary>
 
 2026-10-30单代理续学。两曲全部15页、88系统已实看；选81处系统细图、7处放大，并回读Gould23页。全目录问题回查累计**108/146，余38份**；资料**15/25，余10项**。这批不增加教材首次覆盖、原生候选或软件适配。0.13.0固定快照仍为104/146、15/25。
 
@@ -93,3 +111,5 @@ Sugar两处gliss. on black keys明确指定黑键，局部8va止于滑奏范围�
 **不下结论：** STYX G原生mp锚点、括号头意图、Sugar震音演奏速度、原工程／逐音播放、翻页及打印。未见实曲原生数据前，不因PDF里的视觉现象判定MuseScore缺陷。
 
 已把上述经验接入间距、节奏、梁干、钢琴织体、八度、持续、标记与布局主题及skill检索。下一批A121《Suzume》8页、A122《Swordland》5页；随后补余38份和10项资源、跨谱矛盾回查、少量高收益原生候选与用户组合验证。源PDF／MSCZ不改，当前学习目标继续。
+
+</details>

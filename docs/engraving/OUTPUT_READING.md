@@ -1,4 +1,12 @@
-# 弧线的假断口：先核裁图、矢量与输出管线
+# 弧线像是断了一截，要补吗？
+
+先打开完整一行，放大原生 PDF，再看导出的图有没有裁到线尾。缩略图少几个像素也会让细线看起来断开。这里没有找到需要重新接弧的证据，保留原来的曲线。
+
+[核对记录](output_reading_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 [入口调整的独立读回](AETHER_ENTRY_CLEARANCE.md)：同刻五／四个音符记录对齐，dim.逻辑和图形范围分别核；93音／3休止、48梁事件、完整MIDI及新重载通过。校准7次复用一份输入/MusicXML缓存，保存各步参数和哈希，减少中间文件。
 
@@ -61,3 +69,5 @@ A062 p1末音上方的开放slur接p2 B附近的接收和弦，邻近有奏法�
 ## 2026-10-31：组合保存与交换输出
 
 [用户谱组合](USER_COMBINED_REVIEW.md)在固定7b4e6fbf宿主复现：m86三个共同列leadingSpace经原生保存后，两处在staff4、一处在staff3，共同q1.5列的保存路径变化；八页实际绘图／像素和三个值保持。读回要结合逻辑时位，不能只数原路径节点。另P3／m150隐藏第二表的MusicXML将`number="2" print-object="no"`写作staff-details正文、属性表为空；完整音乐检查仅单列这一确切布局项及预期移动的尾部octave stop，未忽略其它attributes／directions，也未回导或修改软件。
+
+</details>

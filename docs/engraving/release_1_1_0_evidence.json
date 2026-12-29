@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "version": "1.1.0",
+  "tag": "engraving-v1.1.0",
+  "as_of": "2026-12-29",
+  "stage": "revised-guide",
+  "prior_fixed_tag": "engraving-v1.0.0",
+  "baseline_commit": "99da812dfd6b2898ba2f63fa55f4c40e088da233",
+  "coverage": {
+    "as_of": "2026-12-29",
+    "scope_revision": 2,
+    "goal_status": "in_use",
+    "note": "按看过的原页和做过的试验计数。同一页重读不重复计数。",
+    "first_pass_scores": [
+      146,
+      146
+    ],
+    "first_pass_pages": [
+      1135,
+      1135
+    ],
+    "historical_detail_pages": 379,
+    "deep_scores": [
+      24,
+      24
+    ],
+    "deep_pages": [
+      164,
+      164
+    ],
+    "all_score_closeout": [
+      146,
+      146
+    ],
+    "gould_pages_conservative": [
+      696,
+      696
+    ],
+    "gould_substantive_pages": 598,
+    "gould_non_substantive_pages": 98,
+    "gould_title_or_contents_pages": 98,
+    "public_resource_scopes": [
+      16,
+      25
+    ],
+    "skill_transfer_scenarios": [
+      8,
+      8
+    ],
+    "user_integrated_rounds": [
+      1,
+      1
+    ],
+    "user_milestones": [
+      4,
+      4
+    ],
+    "skill_topics": [
+      20,
+      20
+    ],
+    "release": "engraving-v1.1.0"
+  },
+  "checks_status": "passed",
+  "checks": {
+    "markdown_in_library": 284,
+    "cases_found_by_id": 146,
+    "original_score_pdf_sha256_matches": 146,
+    "assigned_opening_pages": 146,
+    "local_viewer_pages_present": 1135,
+    "topics": 20,
+    "paired_reading_groups": 25,
+    "project_pytest": 86,
+    "subtests": 33,
+    "viewer_checks": [
+      "本机曲名与读谱问题检索",
+      "曲目和页码跳转",
+      "PDF 页码随翻页同步",
+      "桌面与窄屏",
+      "无原谱的文字版"
+    ]
+  },
+  "unresolved": {
+    "deferred_resource_ids": [
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15"
+    ],
+    "where": "ITERATION_BACKLOG.md"
+  },
+  "case_study": {
+    "reference": "READING_CHECKS.md",
+    "original_user_score_sha256": "4a62cc33723b1c19a207102f27425c983e9fd40d570a2ff65d7a818b82ac91ad",
+    "export_sha256": {
+      "base": "cc265c62364ac401638668d77ad7846719c3b5ec3f661515756ab7ac9c6e02fe",
+      "part": "cc265c62364ac401638668d77ad7846719c3b5ec3f661515756ab7ac9c6e02fe",
+      "staff": "cc265c62364ac401638668d77ad7846719c3b5ec3f661515756ab7ac9c6e02fe",
+      "omit": "605d8d901a3f6b6d44a9ea0800e22139957135473ecc6fdbb3761f0de7ca995e"
+    },
+    "measure": 97,
+    "changed_note_on_velocities": {
+      "fast_voice": 7,
+      "bass_octave": 2,
+      "total": 9
+    },
+    "pedal_control_changes": {
+      "CC64": 310,
+      "CC66": 0
+    },
+    "scope": "原设置、整件乐器和仅该谱表的导出相同。去掉这一条渐强可确定哪些音的力度变化。两份踏板记录都没有 CC66。"
+  },
+  "native_spacing": "shared_spacing_evidence.json",
+  "private_sources_included": false,
+  "reading_html_sha256": "6ed77af1fe4b08bf527e61d308f9d92b1f5b4f7b74db20c7f909ddd0fadb319b",
+  "notes": "页数为累计阅读记录。校验值只确认原件未变。历史研究记录保留当时的版本和本机路径，文字目录不含这些路径。",
+  "manifest_scope": "下列为主要文件。离线包内的 MANIFEST.json 对每份文件另列 SHA-256，清单本身除外。",
+  "files": [
+    {
+      "path": "docs/engraving/PREFERENCES.md",
+      "bytes": 2223,
+      "sha256": "b3c1e8b040cb59cba7d4b601680085cac270cb679916d1fd294cb21f8a61942f"
+    },
+    {
+      "path": "docs/engraving/READING_CHECKS.md",
+      "bytes": 7152,
+      "sha256": "b230e2a7becba0c20b9a738bee8ef4077df74d60c794d2077398ec93c92f0b89"
+    },
+    {
+      "path": "docs/engraving/README.md",
+      "bytes": 2915,
+      "sha256": "ab6d283a509066524acd73d80058dc448bd85242767d4cfc22ad82b0f7ef036d"
+    },
+    {
+      "path": "docs/engraving/SHARED_SPACING.md",
+      "bytes": 3163,
+      "sha256": "c12a8e127bf4ab497c7a54d8c708481fce516bdf8ad5f2e80bbd6fea96f437b0"
+    },
+    {
+      "path": "docs/engraving/progress.json",
+      "bytes": 201272,
+      "sha256": "07361244043aab94ce3fe4889847f5f1685e41eedcef2e804e91ffa08ac58926"
+    },
+    {
+      "path": "docs/engraving/shared_spacing_evidence.json",
+      "bytes": 7517,
+      "sha256": "b5db26e258fee34f4d590025248b1502c82e1df1e3b25f1c52db1bc84bb22cdd"
+    },
+    {
+      "path": "skills/piano-engraving/SKILL.md",
+      "bytes": 4058,
+      "sha256": "7875a5213ef04174088b28c4185531da11e7dfb415083f58bf3e82904e3c83fd"
+    },
+    {
+      "path": "skills/piano-engraving/scripts/engraving_library.py",
+      "bytes": 61328,
+      "sha256": "02bba0b079a8e505c28ec6dc766e1a50a0c0e4592fbe6bcea155fe346cf01097"
+    },
+    {
+      "path": "tools/engraving/build_catalog.py",
+      "bytes": 5416,
+      "sha256": "ba7017ccde79d381ed537a7933659be731b3194b9f397b8597b796a6dd3b9905"
+    },
+    {
+      "path": "tools/engraving/catalog.html",
+      "bytes": 8539,
+      "sha256": "820b38ef2fc02f24c542c784f770291faf2505745af15a4e4e5dc69d9a60be01"
+    }
+  ]
+}

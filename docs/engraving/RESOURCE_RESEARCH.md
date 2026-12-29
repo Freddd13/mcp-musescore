@@ -1,4 +1,14 @@
-# 净书资源：目前真正读到了什么
+# 手册、教程和成品谱各能回答什么
+
+成品谱适合看这一行怎样读，教程能解释作者做过什么操作，手册用来查某个选项实际管什么。要解释一处留白，先从完整谱行找原因，缺哪条证据再去找对应资料。
+
+[逐项查版本](RESOURCE_PLAN_MAPPING.md) · [按问题找教材](BEHIND_BARS_NOTES.md)
+
+[核对记录](spacing_decisions_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-31用户更正作者名为**拾廿七**；已用两份公开作品简介的署名链接交叉核到[UID341170626](https://space.bilibili.com/341170626)。[R10署名关联与下一步](RESOURCE_PLAN_MAPPING.md#拾廿七作者名更正与署名关联r10)记录实际范围；身份已核，具体净书材料待读，资料**16/25、余9项**保持。下文旧名与未定位叙述保留为历史，不再沿用旧名检索。
 
@@ -72,3 +82,5 @@
 同日后续更新：Kokecola净书篇7张关键图已通过公开原始图片链接取得并实际看过，见[SPACING_DECISIONS](SPACING_DECISIONS.md)和[来源哈希](spacing_decisions_evidence.json)。上面的请求失败是较早访问结果；准备/输入篇图片、MPA图及视频的未读状态未因此改变。
 
 2026-10-22：[LilyPond水平间距图与源码补读](SPACING_MODELS.md)已完成18幅官方谱例及相应片段的实际查看／阅读，连同Dorico 6.2选项重读与A102上下文。早期“概述图未显示”保留为历史；本轮仍未安装或编译LilyPond，没有同输入双引擎验证，也不增加用户审美定论。
+
+</details>

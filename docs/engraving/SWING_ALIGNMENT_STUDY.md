@@ -1,4 +1,12 @@
-# 摇摆八分与三连并行：显示、记法和播放怎样协调
+# 摇摆八分和三连音，怎样找共同起点
+
+本例明确按 2 比 1 弹。普通八分音符的第二音会与另一手三连音的第三份同时响。先查演奏说明，再查两手的共同起点。纸上仍可以用等分的八分音符，别把两种距离混为一谈。
+
+[核对记录](swing_alignment_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-31。接[Tokimeki的同步疑点](INTEGRATED_READING_TOKIMEKI_UCHIAGE.md#1-tokimeki先分清书写位置和长短解释)。原PDF只读；新建独立CC0钢琴短谱，比较四条件并完成局部对齐版保存重载，17次原生调用。[输入、图形、音乐与播放证据](swing_alignment_evidence.json)。本研究没有改官谱、用户谱、字体或MuseScore代码。
 
@@ -61,3 +69,5 @@ MusicXML独立核出A／B同一套10音、声部／谱表与时值；C的下部�
 官谱146/146、Gould696/696查阅覆盖、资料16/25、固定迁移8类、用户组合1/1保持。本轮新增**1个原创原生情境、4个条件、1次候选保存重载**，不计新的官谱或教材阅读。只保留必要原生文件与小记录，无新运行时／原谱副本，三张查看图在内存生成。
 
 相关阅读：[间距取舍](SPACING_DECISIONS.md) · [节拍阅读](RHYTHM_READING.md) · [连音判断](TUPLET_DECISIONS.md) · [进度与计划](STATUS_AND_ROADMAP.md)
+
+</details>

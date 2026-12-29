@@ -1,4 +1,42 @@
-# 逐谱阅读十：省略、续段与双踏板不是噪点
+# Great Days、红莲华、Hacking to the Gate、Hanezeve Caradhina、Here、光るなら
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** 从 [A053](#a053) 的突然收弱看到 [A056](#a056) 的两种踏板。把文字放近一点，有时方便认成同一个动作。有时两行文字却要分开，手和脚各有各的起点。
+
+<a id="a052"></a>
+## [A052　Great Days](../INTEGRATED_READING_GRAND_GREAT.md#a052)
+
+第 5 页 I 段半音进行里，先有几组写全的提示，后面才省写。遇到普通十六分音符插入时再看一次，读者是否还能认出下一组怎么分。
+
+<a id="a053"></a>
+## [A053　红莲华](../INTEGRATED_READING_GURENGE_HACKING.md#a053)
+
+第 4 页 F 段把 p sub. 连着读，突然收弱的时点才清楚。旁边的 mp 另有对象，尾声跳转也还要找，别把三处挤成一排。
+
+<a id="a054"></a>
+## [A054　Hacking to the Gate](../INTEGRATED_READING_GURENGE_HACKING.md#a054)
+
+第 5 页 G 段，连续八分音符下方有长音一直留着。沿八分音符看疏密，沿长音的弧看持续，后者经过小节线也不用重新弹。
+
+<a id="a055"></a>
+## [A055　Hanezeve Caradhina](../INTEGRATED_READING_DANGO_HANEZEVE.md#a055)
+
+第 1 页由三拍进入 A 的四拍，到了 C 段还能看到 pp 和 mf 两层力度。主题简单，仍要把拍子变在哪里、哪一层更响交代清楚。
+
+<a id="a056"></a>
+## [A056　Here](../INTEGRATED_READING_HERE.md#a056)
+
+第 8 页第 3 行同时有两种踏板提示。分别找出何时踩下、何时放开，保留不同的终点。长音上的延音线还要另外看，松脚和松键可以相隔一段时间。
+
+<a id="a057"></a>
+## [A057　光るなら](../INTEGRATED_READING_HIKARU_HISTORY.md#a057)
+
+第 3 页 E 前后，符干分出两条同时进行的线，l.h. 又告诉人具体哪个音换左手。保留两种提示，不能只凭符干朝向猜手。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-19。A052–A057共36页全页审视，13页近读。PDF只读，位置均为PDF页码；所有“为何”是根据记谱条件与阅读任务的解释，不是出版者访谈。
 
@@ -67,3 +105,5 @@
 ## 本批新增的诊断要求
 
 省略连音数字要确认连续解释；续段线要跨行追终点；踏板标记要区分具体类型；力度要区分同谱表内的角色。先判断这些，再讨论视觉净空与是否重复。具体跨谱表规范已补入[专题](../CROSS_STAFF_STUDY.md)，不能仅凭无碰撞即判优秀。
+
+</details>

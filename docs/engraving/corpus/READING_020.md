@@ -1,4 +1,42 @@
-# 逐谱阅读二十：信息省写与声部连续性
+# Silhouette、Sincerely、Sirius、Snow halation、Sparkle、SPECIALZ
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** [A115](#a115) 和 [A116](#a116) 都有连续重复的连音。第一组从几个普通音后面开始时，多一个短括号最管用。分法稳定下来以后，重复写满数字的好处就小了。
+
+<a id="a112"></a>
+## [A112　Silhouette](../INTEGRATED_READING_SILHOUETTE_SIRIUS.md#a112)
+
+第 7 页 P 段开头的空心符头，向上接着旋律的二分音符符干，向下又连着八分三连音的梁。保留两根符干，才能同时看出长音要留多久、快音从哪里开始。
+
+<a id="a113"></a>
+## [A113　Sincerely](../INTEGRATED_READING_SINCERELY.md#a113)
+
+第 7 页 J 的震音把持续伴奏压缩成容易辨认的形状。给这一小节足够宽度，先让人看清旋律在哪里动，再看是否需要写出每一下交替。
+
+<a id="a114"></a>
+## [A114　Sirius](../INTEGRATED_READING_SILHOUETTE_SIRIUS.md#a114)
+
+第 2 页 C 段，只有一部分高音需要八度线。让线尾及时落下来，既省加线，也让后面回到原音区的走向容易辨认。
+
+<a id="a115"></a>
+## [A115　Snow halation](../INTEGRATED_READING_SNOW_SPARKLE.md#a115)
+
+第 2 页末行，先弹两个普通三十二分音符，才进入连续五连音。给第一组加个短括号，能把开头两音排除在外。到了连续重复的地方，逐组的数字和里面一层短梁已经够用了。
+
+<a id="a116"></a>
+## [A116　Sparkle](../INTEGRATED_READING_SNOW_SPARKLE.md#a116)
+
+第 1 页三连音的规律建立后，可以少写几个 3。第 6 页普通音和连音混在一起，重新写出数字和括号很有用，读者能看清从哪一音开始三等分。
+
+<a id="a117"></a>
+## [A117　SPECIALZ](../INTEGRATED_READING_SPECIALZ_GHIBLI.md#a117)
+
+第 2 页 D 到 E，半音变化多，下面的伴奏却很固定。让伴奏的位置好预测，给上方的临时变音单独让位。括起来的低音还要查本曲说明，别擅加踏板。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-19。A112–A117共43页全页审视，14页近读；页码为PDF，原件只读。以下是实际可见情境及阅读收益解释，没有工程编码、作者意图或新候选的验收。
 
@@ -65,3 +103,5 @@
 2026-10-30：[Snow／Sparkle十四页整曲回查](../INTEGRATED_READING_SNOW_SPARKLE.md)补A115全7页41系统、A116全7页45系统。重复三连省写与首次混合值分判；两个8休止＋两个16亦构成一拍三连。连续四个5有内梁，普通32后首5及J前三连32列局部范围候选；Sparkle反复八普通32＋七连16＋七连16。D.S.实际先回E，再经To Coda进尾声；八度、手、独立力度和持续保范围。源工程、全音高／播放、实曲候选及打印仍待核，首轮历史计数不增。
 
 2026-10-30：[SPECIALZ整曲回查](../INTEGRATED_READING_SPECIALZ_GHIBLI.md)补A117全部5页29系统：E稳定16列与二度移头、G切分、J分层及独立力度；末a tempo仅下头接收旧tie，p在q3.5首16，最后休止无延长。C括号头含义待说明，不擅套Sost.。原工程、全音高／播放、实曲替代与实际使用仍待核；首轮历史计数不增。
+
+</details>

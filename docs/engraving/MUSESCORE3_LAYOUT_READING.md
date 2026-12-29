@@ -1,4 +1,14 @@
-# MuseScore 3排版手册回查：认清调的是哪一层
+# 在 MuseScore 里该调哪一种间距
+
+整首太密先看纸幅、谱表大小和样式。某一行有疏有挤，再调相邻小节的伸展。某一拍需要给升号让地方，才调局部。改动以后回看下一行从哪里开始。
+
+![在 MuseScore 里该调哪一种间距 · 自制谱例 1](fixtures/spacing-factor-comparison.png)
+
+[核对记录](musescore3_layout_reading_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-11-02后续：[Local relayout本机比较已4/4条件、1/1重载](BEAM_OPERATIONS_STUDY.md)。确认只重分组内位置的范围；混合细分钢琴例因破坏共同起音而拒绝。下文“尚无新原生比较”保留为原批次状态，R20旧范围和证据不改。
 
@@ -110,3 +120,5 @@ Skill现在可直接应用两点：先说明所调参数实际控制的层次；
 原PDF、MSCZ、教材和用户GUI未用于本次试验；软件仓库仅只读，已有他任务的修改保留。没有新增官谱或Gould覆盖、用户审美选择、实曲候选、打印／试听或文件删除。手册图待补，完整资源目标继续保持。
 
 2026-10-29补查：官方打印版所连正常／Local relayout／页面设置三个图址仍返回cache miss，未取得图像阅读。R20正文8/8、图0/14保持，资源累计13/25没有增加。[本批记录](konosuba_kuchizuke_closeout_evidence.json)保存三图URL；继续其它可读材料，不把图注或源码当成已看谱图。
+
+</details>

@@ -1,4 +1,12 @@
-# unlasting：先认作用层和时间，再安排标记通道
+# 《unlasting》哪一条线最值得先调
+
+先看 H 前弧线穿过连梁的地方。弧尾若混进粗梁里，读者不容易看出句子在哪里停。尾页的渐弱文字另看整句意思，别为了收拢线条而改掉渐弱起点。
+
+[核对记录](unlasting_reading_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-10-22。A137完整六页复读，另看十二个系统／局部区域；Gould印刷p104–108、321–324完整图文复核。页码均指本机PDF；来源、实际图页、裁图局限与只读哈希见[证据](unlasting_reading_evidence.json)。本轮用现有skill的markings／curves入口查知识，再读原谱；此前已读过本谱笔记，因此不是陌生盲测或独立行为评测。
 
@@ -60,3 +68,5 @@ skill的`markings`、`curves`及`cross-staff`经既有专题连接此例；新�
 
 
 2026-11-01：[长文字研究](LONG_DYNAMIC_TEXT_STUDY.md)回看p6及完整末两行，补Gould p106–107与五篇Dorico6.2正文。三个原创条件／一次重载验证完整短语和续行提醒可用，支持此处有条件比较；这是不同音乐的机制例，原官谱仍无原生替代。铺词的方向感和完整短语的首次识别各有收益，不登记用户偏好。
+
+</details>

@@ -3,6 +3,8 @@ import hashlib
 import importlib.util
 import json
 from pathlib import Path
+import re
+import runpy
 import subprocess
 import sys
 import unittest
@@ -66,6 +68,64 @@ class EngravingLibraryTests(unittest.TestCase):
         self.assertEqual(data["references"], [])
         self.assertEqual(data["matching_files"], 0)
         self.assertEqual(len(data["start_here"]), 3)
+
+    def test_all_scores_have_a_readable_entry_in_cases(self):
+        records = json.loads((LIBRARY / "progress.json").read_text(encoding="utf8"))["corpus"]
+        index = (LIBRARY / "corpus/INDEX.md").read_text(encoding="utf8")
+        self.assertEqual(len(records["closeout_records"]), records["planned_scores"])
+        for score, record in records["closeout_records"].items():
+            name = record["note"]
+            self.assertIn(name, locator.TOPICS["cases"])
+            self.assertIn(f"(../{name}#{score.lower()})", index)
+            article = (LIBRARY / name).read_text(encoding="utf8").partition(locator.NOTES_MARKER)[0]
+            self.assertIn(f'## {score}　', article)
+            self.assertIn(f'<a id="{score.lower()}"></a>', article)
+
+    def test_current_case_by_title_number_and_measure(self):
+        for topic, question, expected in [
+            ("cases", "Kura Kura", "A080"),
+            ("cases", "A081", "A081"),
+            ("curves", "跨谱表 弧 绕回 末音", "跨谱表的弧"),
+            ("piano", "第97小节 渐强", "第 97 小节"),
+        ]:
+            with self.subTest(question=question):
+                data = self.run_cli("--topic", topic, "--query", question)
+                self.assertIn(expected, data["matches"][0]["heading"])
+                for row in data["matches"]:
+                    document = Path(row["path"]).read_text(encoding="utf8")
+                    self.assertIn(row["excerpt"].strip("…"), document.partition(locator.NOTES_MARKER)[0])
+
+    def test_catalog_matches_all_scores_and_has_no_private_links(self):
+        script = runpy.run_path(str(ROOT / "tools/engraving/build_catalog.py"))
+        index, cards = script["catalog"](LIBRARY / "corpus", private=False)
+        self.assertEqual(index, (LIBRARY / "corpus/INDEX.md").read_text(encoding="utf8"))
+        html = script["viewer"](cards)
+        data = re.search(r'<script type="application/json" id="scores">(.*?)</script>', html, re.S)
+        self.assertEqual(json.loads(data[1]), cards)
+        self.assertNotIn("file://", html)
+        self.assertNotIn("source_path", html)
+        self.assertEqual(len(cards), 146)
+        self.assertEqual(sum(c["pages"] for c in cards), 1135)
+        self.assertEqual(len(set(c["id"] for c in cards)), len(cards))
+        self.assertEqual(len(set(c["comparison"] for c in cards)), 26)
+        for card in cards:
+            self.assertTrue(card["comparison"])
+            self.assertNotIn("](#", card["comparison"])
+            self.assertIn(f'第 {card["page"]} 页', card["advice"], card["id"])
+            self.assertFalse(card["filename"])
+            self.assertFalse({"images", "boards", "pdf", "first", "note"}.intersection(card))
+            self.assertLessEqual(card["page"], card["pages"])
+        self.assertNotIn('</script><script>', script["viewer"]([{"title": "</script><script>"}]))
+
+    def test_old_measurements_are_available_on_request(self):
+        name = "AVID_WIDTH_BUDGET.md"
+        # A historical number in the raw study, absent from the current advice.
+        query = "184.39102mm"
+        old = self.run_cli("--topic", "layout", "--query", query, "--notes")
+        self.assertIn(name, [Path(p).name for p in old["references"]])
+        current = self.run_cli("--topic", "layout", "--query", query)
+        self.assertNotIn(name, [Path(p).name for p in current["references"]])
+        self.run_cli("--topic", "layout", "--notes", expected=2)
 
     def test_invalid_limits_and_empty_search(self):
         for args in [("--limit", "3"), ("--query", "rest", "--limit", "0"),

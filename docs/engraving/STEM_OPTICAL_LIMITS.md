@@ -1,4 +1,16 @@
-# 均干的代价：独立快线与行宽容量
+# 一条梁顺了，另一串十六分音符却乱了
+
+保留默认版。这里另一声部也有连续十六分音符，按跨表符干重新分配会破坏它的节奏。缩到 45 毫米时，两版都太挤，先给这一段多留点地方。
+
+![一条梁顺了，另一串十六分音符却乱了 · 自制谱例 1](fixtures/stem-optical-fine-comparison.png)
+
+![一条梁顺了，另一串十六分音符却乱了 · 自制谱例 2](fixtures/stem-optical-tight-comparison.png)
+
+[核对记录](stem_optical_limits_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 2026-11-02，0.27之后工作分支补充。**本次连续十六分以默认版为优先；45mm窄版两种排法都拒绝。** 前者虽保住共同起音，校正跨表干距仍会打乱另一条连续快线；后者已超出本实验样式的容量，干距比率不能证明版面合格。
 
@@ -62,3 +74,5 @@ LilyPond 2.26官方[第30章限定小节](https://lilypond.org/doc/v2.26/Documen
 C重载头／干坐标差为0，五线右端差0.01 SVG单位；不称整图逐像素或SVG逐字节相同。1936文件冻结运行时与五份原件沿既有指纹保持；无原件／运行时复制、删除、打印或用户采用成绩。字体保持固定，没有进入字体开发线。
 
 [六份原创输入及两张图](fixtures/README.md)均CC0：`stem-optical-tight-base/joint.mscx`、`stem-optical-fine-base/shared/interpolate/balanced.mscx`。[证据](stem_optical_limits_evidence.json)保留实际配方、调用、坐标与来源范围；[当前进度](STATUS_AND_ROADMAP.md)明确四边界已2/4、仍余头型与标记通道两类。固定0.27标签保持，工作分支skill已可用本判断。
+
+</details>

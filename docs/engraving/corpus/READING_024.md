@@ -1,4 +1,42 @@
-# 逐谱阅读二十四：稳定背景与流动前景
+# 打上花火、unlasting、unravel、Uragirimono no Requiem、Vogel im Käfig、We Are!
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** 看 [A138](#a138) 第 3 页 F 段的五连音，再看 [A140](#a140) 第 3 页 D 段的九连音。前者开头有两份时间要等，后者弹完一拍就改回普通时值。标数字时，前一处要让人看清从哪儿开始数，后一处要让人看清数到哪儿停。
+
+<a id="a136"></a>
+## [A136　打上花火](../INTEGRATED_READING_TOKIMEKI_UCHIAGE.md#a136)
+
+第 4 页 F 上方连续波浪形的快音有两层梁，数完四拍可确认是十六分音符。原来按三十二分音符理解会多算一层细分，也会错误估计需要的宽度。
+
+<a id="a137"></a>
+## [A137　unlasting](../INTEGRATED_READING_UNLASTING_UNRAVEL_CLOSEOUT.md#a137)
+
+第 5 页底行，八度线和渐强后面各有一排虚线。下一页开头重写了 8，渐强却没找到对应的续写。保留两条线各自的画法，别把渐强直接延到 K 的 ff。
+
+<a id="a138"></a>
+## [A138　unravel](../INTEGRATED_READING_UNLASTING_UNRAVEL_CLOSEOUT.md#a138)
+
+第 3 页第 5 行 F 段，第一组五连音只见三个符头。开头的八分休止符占了两份，接着三个十六分音符各占一份。把休止符也放在数字 5 的范围内，第一音就不会抢到拍头。
+
+<a id="a139"></a>
+## [A139　Uragirimono no Requiem](../INTEGRATED_READING_URAGIRI_VOGEL.md#a139)
+
+第 2 页 C 附近，四分音符三连音下方是慢和弦。给括号首尾留清楚的位置，读者便能靠和弦数拍。慢速段遇到重升号也要留足空隙。
+
+<a id="a140"></a>
+## [A140　Vogel im Käfig](../INTEGRATED_READING_URAGIRI_VOGEL.md#a140)
+
+第 3 页首行 D 段，上行和下行各占一拍。第三拍上行是九连音，第四拍下行是八个普通三十二分音符。看起来很对称，手上却换了分法。把 9 留在上行，别给下行补一个。
+
+<a id="a141"></a>
+## [A141　We Are!](../INTEGRATED_READING_WEARE_WEIGHT.md#a141)
+
+第 5 页上方半音十六分音符很密，下方八分音符给人稳定的参照。滑奏过后进入 G 的慢和弦，给落点留出余地，别把前面的快音间距一直沿用下去。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-19。A136–A141共38页全页审视，17页近读；PDF页码，原谱只读。阅读收益是依据可见组织提出的解释，未经演奏或改善候选验证。
 
@@ -51,3 +89,5 @@ p7局部5组下降、短8va与跨表长上行接K；K上部保持、短运行、
 2026-10-30：[Uragirimono／Vogel十三页最终回查](../INTEGRATED_READING_URAGIRI_VOGEL.md)补74系统、64处系统细图和11范围图。保稳定活动及完整／含休止组，部分3／5比较短括号；D上9下普通8与跨表干轴改正初读。补一房／二房不同长度、实际D.S.／Coda、局部a tempo及最终静默。29条局部时值核对；30页Gould复读、0新增覆盖，无新原生／适配。
 
 2026-10-30：[We Are!十四页批次中的八页最终回查](../INTEGRATED_READING_WEARE_WEIGHT.md)补47系统、37处系统细读。完整两组5后确有两个普通四分；K括号B3为双手同音投影，H旋律跨表实线可比虚线，末两手错开攻击后共同延长休止。与Weight共29条局部时值、33页Gould复读，0新增书覆盖，无新原生／适配。
+
+</details>

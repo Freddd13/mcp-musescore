@@ -1,4 +1,42 @@
-# 逐谱阅读十三：开放弧、复合拍与节奏读法
+# Kawaki wo Ameku、JANE DOE、Key Medley、KICK BACK、喜剧、Killy Killy Joker
+
+[全部曲目](INDEX.md) · [初读时看过的页码](reviews.json)
+
+**对照着读。** [A074](#a074) 和 [A075](#a075) 各有一处容易沿着前面的惯性弹下去。一个暂时改回均分，另一个翻页后只剩半小节。提前一拍让演奏者看见变化，比事后补一个提示有用。
+
+<a id="a070"></a>
+## [A070　Kawaki wo Ameku](../INTEGRATED_READING_KAWAKI_JANE.md#a070)
+
+第 4 页 H 的高音保持时，下干音仍在跑。先把高音要留到哪里看清，再看快音的梁。把长音移近快音，反倒容易读成又弹了一次。
+
+<a id="a071"></a>
+## [A071　JANE DOE](../INTEGRATED_READING_KAWAKI_JANE.md#a071)
+
+第 1 页的 9/8 长和弦下还有别的动作。按大拍找到各层开始的位置，保留各自的符干。到了末页 M 至 O，细分熟悉，主次却已轮换。
+
+<a id="a072"></a>
+## [A072　Key Medley](../INTEGRATED_READING_KEY_KICK.md#a072)
+
+第 5 页 G 到 I，先看上一只手要按住什么，再沿提示找下一只手从哪里接。即使两组音在同一条梁上，接手处也值得写清。
+
+<a id="a073"></a>
+## [A073　KICK BACK](../INTEGRATED_READING_KEY_KICK.md#a073)
+
+第 3 页 E 到 F，短弧、断奏点和重音同时出现。缩放到正常大小，仍要看得出哪几个音成组、哪个音要短、哪个音要突出。
+
+<a id="a074"></a>
+## [A074　喜剧](../INTEGRATED_READING_KIGEKI_KILLY.md#a074)
+
+开头的长短提示画的是十六分音符。第 2 页短 2/4 先提示均分，到 D 又恢复长短。保留等式里两层梁，才能和同页另写的八分三连音分开读。
+
+<a id="a075"></a>
+## [A075　Killy Killy Joker](../INTEGRATED_READING_KIGEKI_KILLY.md#a075)
+
+第 4 页 H 段末尾没有结束小节线。翻到第 5 页，先补上同一个 4/4 小节的后两拍。想让整小节留在一页，还得看翻页前哪只手能腾出来。
+
+<!-- research-notes -->
+<details>
+<summary>查看初读笔记，遇到更正以曲名链接里的复查为准（按当时的研究日期保存）</summary>
 
 2026-10-19。A070–A075共42页全页审视，13页近读；PDF页码，原件只读。标题和可见记号是事实，阅读理由是基于上下文的解释。
 
@@ -63,3 +101,5 @@
 2026-10-29：A072／A073完成[18页整曲问题回查](../INTEGRATED_READING_KEY_KICK.md)，核106系统、R有效拍序与前缀预算、P／I稳定活动、Y分组、主次／手、滑奏／震音及末尾。原首批近读计数不变，具体判断及未解项见新文。
 
 2026-10-29：A074／A075完成[11页整曲问题回查](../INTEGRATED_READING_KIGEKI_KILLY.md)、61系统；就地纠正Kigeki提示音值为十六分，补F混合五头／13:8、等式方向与Killy H跨页2＋2的4/4。初批近读数保持；当前保留、比较与未知见新文。
+
+</details>

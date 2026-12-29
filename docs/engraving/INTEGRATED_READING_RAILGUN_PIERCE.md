@@ -1,4 +1,20 @@
-# Railgun／Pierce：稳定活动、部分连音与错开的段落入口
+# 《only my railgun》与《Pierce the Heavens》
+
+<a id="a101"></a>
+## A101　only my railgun
+
+第 8 页 O 段，下方伴奏的步子很稳。让它保持容易跟读的间隔，上方和弦按各自的升降号和厚度留地方。和弦宽度仍可以有变化。
+
+<a id="a103"></a>
+## A103　Pierce the Heavens
+
+第 2 页 B 到 C，长音还没结束，旁边已经有好几组短音过去。保留两者各自的连接，让人能一面留住旧音，一面读下一组。
+
+[按曲名查谱](corpus/INDEX.md) · [原页与核对记录](railgun_pierce_closeout_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>展开逐页笔记和谱例细节（按当时的研究日期保存）</summary>
 
 2026-10-29。A101《only my railgun》八页47系统、A103《Pierce the Heavens with your drill!》四页23系统全部回查，另看42处完整系统细图及一处开头小音符放大。随问题复读Gould印刷p40、41、43、125、185、189、190、200、203、207、213、215、223–225、311、315、323–324、487、490共21页；教材覆盖增量0。76张不同本地视图、142个选定实头、90个普通活动间隔及20项时值核算见[证据](railgun_pierce_closeout_evidence.json)。整曲问题回查94/146、余52份。另补完[R22正文与两幅技术图](DORICO_EDITORIAL_PRACTICE.md)，资料14/25、余11项。
 
@@ -87,3 +103,5 @@ Railgun每页系统数5／6／6／6／6／6／6／6，Pierce为5／6／6／6，�
 R22两幅图补的是时值层级的空间分配：较大比值可让长值得到更多预算，同时压缩快段；不能据此推成所有同值活动都会更稳定。详见[Dorico实践补读](DORICO_EDITORIAL_PRACTICE.md)，不要把文章作者的选择记成用户已选审美。
 
 下一步可直接按skill只读检查部分连音范围、拍内归属和稳定层的占位；需要动作时做少量原生副本候选。完整音高／播放、原生voice及踏板字段、实曲候选与打印翻页仍有未验证项。用户组合0/1／准备2/4保持，无新原生实验或软件适配，原PDF／MSCZ未改。
+
+</details>

@@ -1,4 +1,12 @@
-# 连音标记的三种判断：保留、补范围、说明比例
+# 保留数字、补括号，还是写清比例
+
+梁只连这一组，时长又容易算，保留数字。普通音和连音共梁，给连音加短括号。连哪些音已经清楚，却不知道用几拍弹完，就交代比例。三种情况要解决的问题不同。
+
+[核对记录](tuplet_decisions_evidence.json)
+
+<!-- research-notes -->
+<details>
+<summary>查阅原始记录、测量和出处（按当时的研究日期保存）</summary>
 
 [含休止的完整六连梁](TUPLET_REST_SCOPE_STUDY.md)补充条件：在原创三层例中，先把整个六连与普通32尾音分开，再讨论取消括号；首休止仍可见，数字靠自身梁。自动反向与错误数字位置都保留，E／F为本线局部候选，m97尚未迁移。
 
@@ -58,3 +66,5 @@ J07／J08的成员本身已有各自完整梁，主要负担在“这组占多�
 对未来自动净书，这些是判断前提与正反例。本阶段没有新增MCP／插件／本体能力，没有把PDF比例推读登记成已核原生字段，也没有向任何原谱写回。
 
 相关阅读：[连音层级与省写](TUPLET_READING.md) · [记法细节](NOTATION_DETAILS.md) · [Kimi／Kizuna](INTEGRATED_READING_KIMI_KIZUNA.md) · [Melissa／Merry](INTEGRATED_READING_MELISSA_MERRY.md) · [Kawaki／JANE](INTEGRATED_READING_KAWAKI_JANE.md) · [组曲第十二章](MEDLEY_200_CH12.md) · [第十三章](MEDLEY_200_CH13.md)
+
+</details>

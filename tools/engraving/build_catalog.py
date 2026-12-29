@@ -1,42 +1,112 @@
-"""Build the review index and a private, local-only image browser from recorded reading."""
-import html
+"""Build an index of score notes. Keep library paths and scans in the local viewer only."""
+import argparse
 import json
 from pathlib import Path
+import re
 
 REPO = Path(__file__).resolve().parents[2]
-BASE = REPO/'docs/engraving/corpus'
-PRIVATE = REPO/'tmp/engraving/corpus'
+BASE = REPO / 'docs/engraving/corpus'
+PRIVATE = REPO / 'tmp/engraving/corpus'
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def score_example(library, note, number):
+    text = (library / note).read_text(encoding='utf-8').partition('<!-- research-notes -->')[0]
+    match = re.search(rf"^## {number}\s+([^\n]+)\n\n([^\n]+)", text, re.MULTILINE)
+    if not match:
+        raise ValueError(f'No reading example for {number} in {note}')
+    return match.groups()
+
+
+def catalog(base, private):
+    inventory = read_json(base / 'inventory.json')
+    review = read_json(base / 'reviews.json')
+    records = read_json(base.parent / 'progress.json')['corpus']['closeout_records']
+    complete = {r['id']: r for r in review['scores']}
+    partial = {r['id']: r for r in review.get('partial_scores', [])}
+    comparisons = {}
+    for name in {r['note'] for r in [*complete.values(), *partial.values()]}:
+        text = (base / name).read_text(encoding='utf-8').partition('<!-- research-notes -->')[0]
+        prompt = re.search(r'^\*\*对照着读。\*\* (.+)$', text, re.MULTILINE)
+        if prompt:
+            comparisons[name] = re.sub(r'\[(A\d{3})\]\(#a\d{3}\)', r'\1', prompt[1])
+    lines = [
+        f'# {inventory["score_count"]} 份钢琴谱，按曲名找例子', '',
+        '在页内搜曲名或编号。点曲名看这份谱最值得借鉴的一处，点右栏可展开初读记录。'
+        '页码从原 PDF 的第 1 页开始，一行包括钢琴上下两行谱表。', '',
+        f'原谱共 {inventory["total_pages"]} 页，已读完 {len(complete)} 份。'
+        '想边读边看谱，可用[本机对照目录](../../ENGRAVING_SKILL.md)。', '',
+        '[研究进度](../STATUS_AND_ROADMAP.md) · [文件清单](inventory.json) · '
+        '[初读页码](reviews.json) · [原件核对](verification.json)', '',
+        '| 编号 | 曲名与读谱判断 | 页数 | 初读 |', '| --- | --- | ---: | --- |',
+    ]
+    cards = []
+    for score in inventory['scores']:
+        number = score['id']
+        row = complete.get(number) or partial.get(number)
+        state = 'read' if number in complete else 'partial' if row else 'pending'
+        note = records.get(number, {}).get('note')
+        title, explanation = (score_example(base.parent, note, number) if note else
+                              (Path(score['relative_path']).stem, '还没有这份谱的读谱建议。'))
+        anchor = '#' + number.lower()
+        name = title.replace('|', '&#124;')
+        if note:
+            name = f'[{name}](../{note}{anchor})'
+        first = '—'
+        if row:
+            group = Path(row['note']).stem.removeprefix('READING_')
+            label = f'第 {int(group)} 组' if group.isdigit() else '分章导读'
+            first = f'[{label}]({row["note"]}{anchor})'
+        lines.append(f'| {number} | {name} | {score["pages"]} | {first} |')
+        card = dict(id=number, title=title, advice=explanation, pages=score['pages'], state=state,
+                    comparison=comparisons.get(row['note'], '') if row else '',
+                    topics=row['topics'] if row else [], filename=score['relative_path'] if private else '')
+        # Jump only to a page explicitly mentioned by the author of the note.
+        page = re.search(r'第\s*(\d+)\s*页', explanation)
+        card['page'] = int(page[1]) if page else 1
+        if not 1 <= card['page'] <= score['pages']:
+            raise ValueError(f'Page outside {number}: {card["page"]}')
+        if state == 'partial':
+            card['read_pages'] = len(row['screened_pages'])
+        if private:
+            folder = PRIVATE / number
+            card['images'] = {int(p.stem.split('-')[-1]): p.relative_to(PRIVATE).as_posix()
+                              for p in folder.glob('page-*.jpg')}
+            card['boards'] = [p.relative_to(PRIVATE).as_posix() for p in sorted(folder.glob('board-*.jpg'))]
+            pdf = Path(score['source_path'])
+            if pdf.is_file():
+                card['pdf'] = pdf.as_uri()
+            if row:
+                card['first'] = (base / row['note']).as_uri() + anchor
+            if note:
+                card['note'] = (base.parent / note).as_uri() + anchor
+        cards.append(card)
+    return '\n'.join(lines) + '\n', cards
+
+
+def viewer(cards):
+    template = Path(__file__).with_name('catalog.html').read_text(encoding='utf-8')
+    # Escape markup in filenames even inside an inert JSON script.
+    data = json.dumps(cards, ensure_ascii=False).replace('<', r'\u003c')
+    return template.replace('<!-- scores -->', data)
 
 
 def main():
-    inventory = json.loads((BASE/'inventory.json').read_text(encoding='utf-8'))
-    review = json.loads((BASE/'reviews.json').read_text(encoding='utf-8'))
-    complete = {r['id']: r for r in review['scores']}
-    partial = {r['id']: r for r in review.get('partial_scores', [])}
-    lines = ['# 官谱全目录与阅读入口', '',
-             f'目录共{inventory["score_count"]}份、{inventory["total_pages"]}页。已完成本轮逐谱案例记录{len(complete)}份，另有{len(partial)}份分段阅读中。页级记录见JSON；清点、渲染不计为阅读。', '',
-             '[当前目标与完成条件](../CONTINUOUS_STUDY.md) · [阅读记录](reviews.json) · [证据核查](verification.json)', '',
-             '本机图片在项目`tmp/engraving/corpus/`，打开其中`index.html`可按曲名、主题和阅读状态查图。原谱只读。历史专题与本轮分开，不重复冒计。', '',
-             '| ID | 文件 | 页数 | 本轮阅读 | 笔记 |', '| --- | --- | ---: | --- | --- |']
-    cards = []
-    for score in inventory['scores']:
-        row = complete.get(score['id']) or partial.get(score['id'])
-        state = 'read' if score['id'] in complete else 'partial' if row else 'pending'
-        label = '已有逐谱案例' if state == 'read' else f'部分：{len(row["screened_pages"])}/{score["pages"]}页' if row else '待逐谱阅读'
-        note = f'[{row["note"]}]({row["note"]})' if row else '—'
-        filename = score['relative_path'].replace('|', '&#124;')
-        lines.append(f'| {score["id"]} | {filename} | {score["pages"]} | {label} | {note} |')
-        topics = '、'.join(row['topics']) if row else '尚未记录本轮实际阅读，生成图片不等于已分析。'
-        boards = ' '.join(f'<a href="{score["id"]}/board-{n:02d}.jpg">第{(n-1)*6+1}–{min(n*6,score["pages"])}页拼图</a>' for n in range(1,(score['pages']+5)//6+1))
-        note_link = f'<a href="{(BASE/row["note"]).as_uri()}">研究笔记</a>' if row else ''
-        key = html.escape(score['id']+' '+score['relative_path']+' '+topics, quote=True)
-        cards.append(f'<article data-state="{state}" data-key="{key}"><h2>{score["id"]} · {html.escape(score["relative_path"][:-4])}</h2><p>{score["pages"]}页 · {label} · {note_link}</p><p>{html.escape(topics)}</p><details><summary>页面和原文件</summary><p>{boards}</p><a href="{Path(score["source_path"]).as_uri()}">只读原PDF</a><p><img loading="lazy" src="{score["id"]}/board-01.jpg"></p></details></article>')
-    (BASE/'INDEX.md').write_bytes(('\n'.join(lines)+'\n').encode('utf-8'))
-    intro = f'{inventory["score_count"]}份 / {inventory["total_pages"]}页。已有{len(complete)}份逐谱笔记，{len(partial)}份分段阅读中。这里是学习入口，尚未完成全目录研究。'
-    page = '''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>官谱净书学习</title><style>body{max-width:1200px;margin:32px auto;padding:0 20px;font:17px/1.65 system-ui;background:#f4f2ed;color:#202020}header{position:sticky;top:0;background:#f4f2ed;padding:12px 0;border-bottom:1px solid #aaa}input,select{font:inherit;padding:8px}input{width:60%}article{padding:18px 24px;margin:18px 0;background:white;border-radius:8px}h2{font-size:21px}a{color:#235b74;margin-right:12px}img{max-width:100%;height:auto}summary{cursor:pointer}#count{margin-left:12px}</style><header><h1>官谱净书学习</h1><p>'''+intro+'''</p><input id="query" placeholder="找曲名、主题或编号"><select id="state"><option value="all">全部</option><option value="read">已有逐谱案例</option><option value="partial">分段阅读中</option><option value="pending">待逐谱阅读</option></select><span id="count"></span></header>'''+''.join(cards)+'''<script>const q=document.getElementById('query'),s=document.getElementById('state');function filter(){let n=0;for(const a of document.querySelectorAll('article')){const yes=a.dataset.key.toLowerCase().includes(q.value.toLowerCase())&&(s.value==='all'||a.dataset.state===s.value);a.hidden=!yes;n+=yes;}document.getElementById('count').textContent=n+'份';}q.addEventListener('input',filter);s.addEventListener('change',filter);filter();</script></html>'''
-    PRIVATE.mkdir(parents=True, exist_ok=True)
-    (PRIVATE/'index.html').write_bytes(page.encode('utf-8'))
-    print(f'Indexed {len(cards)} PDFs: {len(complete)} documented, {len(partial)} partial.')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--portable', type=Path, help='Generate only the text viewer, without private paths.')
+    args = parser.parse_args()
+    index, cards = catalog(BASE, private=not args.portable)
+    if args.portable:
+        output = args.portable
+    else:
+        (BASE / 'INDEX.md').write_bytes(index.encode('utf-8'))
+        output = PRIVATE / 'index.html'
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_bytes(viewer(cards).encode('utf-8'))
+    print(f'{len(cards)} scores. {output}')
 
 
 if __name__ == '__main__':

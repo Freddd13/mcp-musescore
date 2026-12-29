@@ -1,4 +1,17 @@
-# 净书知识库与skill发布记录
+# 钢琴净书版本记录
+
+## 1.1.0 · 2026-12-29
+
+按[曲名](engraving/corpus/INDEX.md)可以找到 146 份谱的读法，按[问题](engraving/README.md)可以看两手对齐、换手、力度和分行的例子。每篇先写值得保留或调整的地方。检索默认读这些判断，加 `--notes` 可查当时的实测和试错记录。
+
+[这次的复查](engraving/READING_CHECKS.md)解释了《如果有来生》第 97 小节哪些音受渐强影响、两条长弧和踏板的关系，以及《Kura Kura》《ninelie》和《unlasting》几处容易读错的地方。原有 25 项参考中仍有 9 项暂缓。
+
+[两手一起调间距的对照图](engraving/SHARED_SPACING.md)可以直接看出上方变匀时，下方哪一个降号受到影响。本机目录可以边读边翻谱，离线包里的 `reading.html` 单独打开就能查文字。
+
+[使用和安装](ENGRAVING_SKILL.md) · [版本与核查记录](engraving/release_1_1_0_evidence.json)
+
+<details>
+<summary>展开 1.0.0 和早期研究版的发布记录</summary>
 
 ## 1.0.0首版试用（2026-11-03）
 
@@ -682,3 +695,5 @@ Git标签：`engraving-v0.1.0`。这是净书线首次单独标记的可用研�
 上一批续学[Madoka组曲十页](engraving/INTEGRATED_READING_MADOKA.md)：独立休止与突出旋律的附加干分判；段前准备、跨换拍tie和两手延迟进入各有位置，行容量随拍号及活动密度变化。累计18/24首、120/164页，回查10/146；14个教材页均复读，Gould311/696、迁移2/8保持。已接现有skill，0.3.0标签保持。
 
 前一批补入[Giorno五页整曲](engraving/INTEGRATED_READING_GIORNO.md)：对照主题加厚、切分、梁弧分工与密度变化，复核行中入口／跨页返回，并区分末尾交接与双滑奏。该批后累计17/24首、110/164页，回查9/146；17个教材页均复读，Gould311/696、迁移2/8保持。0.3.0发布快照及证据不改写。
+
+</details>

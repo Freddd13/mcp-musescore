@@ -1,52 +1,34 @@
-# 钢琴净书知识库 1.0.0
+# 钢琴净书 · 1.1.0
 
-这套知识用于解释钢琴谱为什么这样排，判断哪些地方应保留、哪些值得调整，并为MuseScore原生副本提供有依据的候选。先识别演奏者要读的节奏、声部、用手、持续和导航，再讨论几何与风格。
+**一行谱看着不匀，先看另一只手在弹什么。**
 
-**2026-11-03首版试用发布：`engraving-v1.0.0`。** 用户已明确暂缓补齐外部资料，先试用知识库与skill；开发阶段待试用认可后另行启动。原来25项资料的范围与缺口保留，详见[进度](STATUS_AND_ROADMAP.md)和[后续迭代](ITERATION_BACKLOG.md)。
+《如果有来生》第 51 小节，左手一直弹八分音符，后两格却宽了大约四分之一。抬眼看上面，右手正好多了十六分音符。这一格先留。到了第 86 小节，同样是前紧后松，眼前却多了四个变音记号，末尾还有三连音。这次可以试着收一点，只要升降号还认得清。
 
-## 阅读入口
+[第 51 小节](USER_SPACING_APPLICATION.md) · [第 86 小节](SPACING_TRANSFER.md) · [看只把一只手排匀的后果](BEAM_OPERATIONS_STUDY.md) · [按曲名找 146 份谱例](corpus/INDEX.md)
 
-- 使用和安装：[首版使用说明](../ENGRAVING_SKILL.md)。第一次可直接读取项目内skill，无需先连接MCP。
-- 判断依据：[个人偏好](PREFERENCES.md)、[判断指南](JUDGMENT_GUIDE.md)。用户选择、规范条件、可见事实和解释假说分别记录。
-- 具体示范：[三张同曲图怎样判断](V1_TRIAL.md)，包含保留、改善与拒绝，说明播放相同为何仍会误读。
-- 来源：[资源规划与状态](RESOURCE_PLAN_MAPPING.md)、[Behind Bars笔记与页码](BEHIND_BARS_NOTES.md)、[官谱案例](CASES.md)。
-- 可编辑例：[原创fixture](fixtures/README.md)，附原生图、适用条件及失败版标记；数值不作全谱预设。
-- 版本与证据：[发布记录](../ENGRAVING_RELEASES.md)、[1.0完整清单](release_1_0_0_evidence.json)。以前逐轮进展保存在[研究历史](README_RESEARCH_HISTORY_0_34.md)。
+## 从眼前的问题开始
 
-## 按问题查知识
+| 读谱时卡在哪里 | 先看哪一处 |
+| --- | --- |
+| 同样的八分音符，一会儿挤一会儿空 | [另一只手多弹了什么](SPACING_STUDY.md) · [两手一起挪的前后图](SHARED_SPACING.md) |
+| 跑到一半，不知道哪只手接 | [顺着梁找接手的那个音](CROSS_STAFF_STUDY.md) |
+| 看到一个 6，怎么只弹四个音 | [第 97 小节开头的休止已经占了两份](M97_GROUP_BOUNDARY_TRANSFER.md) |
+| 弧、梁和渐强线碰在一起 | [看弧尾离最后一个音多远](CROSS_STAFF_SLUR_ROUTING.md) · [渐强到底管谁](READING_CHECKS.md) |
+| 低音已经按住，要不要再弹 | [同一段琶音的三张图](V1_TRIAL.md) |
+| 翻页后还要高八度吗 | [先找续写的 8，再找线尾](OCTAVE_READING.md) |
+| 这句要不要另起一行 | [《Avid》第 4 页两种分行的代价](AVID_WIDTH_BUDGET.md) |
+| 想从头审一份钢琴谱 | [拿一行谱试读](JUDGMENT_GUIDE.md) · [整页怎么查](PAGE_FLOW_STUDY.md) |
 
-```text
-python skills/piano-engraving/scripts/engraving_library.py --topic spacing --query "共同起音 变音" --limit 5
-```
+## 用自己的谱试一次
 
-命中后读相关上下文及原案例，不默认加载全库。定位器只使用Python标准库，不创建索引缓存。20个主题入口保持可用：
+在 Codex 里附上谱，写“用 `$piano-engraving` 看第 49 到 52 小节。左手哪几格可以收，哪几格应该留？先看整行，原件别动。”
 
-| 当前问题 | topic | 首要判断 |
-| --- | --- | --- |
-| 整曲／整页 | overview | 先找最影响跟读和归属的少量问题 |
-| 间距／两手对齐 | spacing | 真实时间列、必要符号占位、干轴与整行预算 |
-| 拍组／梁 | rhythm、beams | 拍层、组界、实际梁层及干向／坡度 |
-| 速度与自由段 | tempo | 单位、实际生效点、严格时值与演奏解释 |
-| 弧线 | curves | tie／slur／持续提示、成员、续接和通道 |
-| 力度／表情 | markings | 作用层、时间及完整限定词 |
-| 装饰／滑奏 | ornaments、glissandi | 真实动作、辅助音与开始／结束范围 |
-| 谱号／八度 | clefs、octaves | 音区和加线收益、进入准备、完整作用范围 |
-| 反复／出口 | navigation | 实际经过顺序、准备和目标 |
-| 声部／用手／踏板 | piano、cross-staff | 音乐层与编辑容器分别辨认 |
-| 符号与记法 | notation | 本谱定义、规范条件及改写代价 |
-| 行页布局 | layout | 密度、段落、导航与翻页机会 |
-| 查证与实现 | sources、cases、baseline、implementation | 来源定位、宿主实测与后续能力缺口 |
+看[使用与检索](../ENGRAVING_SKILL.md)或[在 MuseScore 里调一个拍位](IMPLEMENTATION.md)。本机试排用副本。项目自制的[谱例和对照图](fixtures/README.md)可以直接打开。
 
-## 当前可用的认识
+想对照着谱页读，打开本机项目里的 `tmp/engraving/corpus/index.html`。搜“换手”或“八度线”，点曲名就能跳到文中提到的那一页。离线包的 `reading.html` 只带文字。
 
-间距先分必要占位、时间列与光学错觉；共同起音保持后还要看各层的节奏轮廓。局部更匀或碰撞更少，都不足以证明全段更易读。小节预算、内部弹性和整行分配分别判断。
+## 怎样查依据
 
-梁、弧、括号与标记的范围承担音乐信息。可以有合理交干、独立线错列和行中段落标记；对齐与省写须有条件。跨表时同时检查动作方向、组界、最短干、数字归属及其它独立层。
-
-净书外观候选和记法提议单列。改Voice、谱表、谱号、时值、拍组、提示变音或持续范围，应解释读法变化。原PDF、MSCZ只读，实验使用独立副本，原生渲染、音乐保护和整行连带由agent核查。
-
-## 材料和适用边界
-
-官谱阅读覆盖146/146份、1135/1135页；固定深读24/24首；Gould文件覆盖696/696页，其中技术598页、辅助98页。它们表示阅读覆盖，后续仍按实际疑问查证。外部资料已闭合16/25项，9项经用户同意暂缓。
-
-发布包包含本项目文字、证据和原创谱例；官谱PDF、教材全文／原图、用户音乐副本、字体和MuseScore运行时不随包提供。在其它电脑分析新谱时可用已有文字判断；需要私有原例才能核实的细节会说明缺少什么。
+- [个人偏好](PREFERENCES.md)记录你明确说过什么。[判断方法](RULES.md)和[补充例子](RULES_EXPANDED.md)说明遇到别的织体怎么取舍。
+- [教材页码](BEHIND_BARS_NOTES.md)和[25 项资料](RESOURCE_PLAN_MAPPING.md)可以追到原例。专题正文给出目前的判断，文末展开可查当时的测量、版本和失败尝试。遇到旧结论和正文不同，以正文的复查为准。
+- [本次改正的几处读法](READING_CHECKS.md) · [进度](STATUS_AND_ROADMAP.md) · [仍缺什么](ITERATION_BACKLOG.md) · [版本记录](../ENGRAVING_RELEASES.md) · [早期研究目录](README_RESEARCH_HISTORY_0_34.md)
